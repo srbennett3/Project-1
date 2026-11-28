@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Graph author="andreworaa" created="Fri Nov 27 15:52:58 PST 2026" guiVersion="7.6.2.27" id="1795823886829" licenseCode="CLP1DNXAXX30552093EX" name="GamePopularity" showComponentDetails="true">
+<Global>
+<Metadata id="Metadata2">
+<Record fieldDelimiter=";" name="DWGamePopularity" recordDelimiter="\n" type="delimited">
+<Field name="app_id" size="10" type="integer"/>
+<Field name="name" size="255" type="string"/>
+<Field name="positive_ratings" size="10" type="integer"/>
+<Field name="negative_ratings" size="10" type="integer"/>
+<Field length="10" name="price" scale="2" size="11" type="decimal"/>
+<Field format="yyyy-MM-dd" name="release_date" size="10" type="date"/>
+<Field name="month" size="7" type="string"/>
+<Field length="12" name="avg_players" scale="2" size="13" type="decimal"/>
+<Field name="peak_players" size="10" type="integer"/>
+</Record>
+</Metadata>
+<Metadata id="Metadata0">
+<Record fieldDelimiter=";" name="Game" recordDelimiter="\n" type="delimited">
+<Field name="app_id" size="10" type="integer"/>
+<Field name="name" size="255" type="string"/>
+<Field name="positive_ratings" size="10" type="integer"/>
+<Field name="negative_ratings" size="10" type="integer"/>
+<Field length="10" name="price" scale="2" size="11" type="decimal"/>
+<Field format="yyyy-MM-dd" name="release_date" size="10" type="date"/>
+</Record>
+</Metadata>
+<Metadata id="Metadata1">
+<Record fieldDelimiter="," label="ragequit-steam-2026-10" name="ragequit_steam_2026_10" previewAttachment="${DATAIN_DIR}/ragequit-steam-2026-10.csv" previewAttachmentCharset="UTF-8" quoteChar="&quot;" quotedStrings="true" recordDelimiter="\r\n" skipSourceRows="1" type="delimited">
+<Field name="rank" type="integer"/>
+<Field name="appid" type="integer"/>
+<Field name="name" type="string"/>
+<Field name="month" type="string"/>
+<Field name="avg_players" type="decimal"/>
+<Field name="peak_players" type="integer"/>
+<Field eofAsDelimiter="true" name="source" type="string"/>
+</Record>
+</Metadata>
+<Connection database="MYSQL" dbURL="jdbc:mysql://localhost:3306/NextQuest" id="JDBC0" jdbcSpecific="MYSQL" name="NextQuest" password="password" type="JDBC" user="root"/>
+<GraphParameters>
+<GraphParameterFile fileURL="workspace.prm"/>
+</GraphParameters>
+<Dictionary/>
+</Global>
+<Phase number="0">
+<Node dbConnection="JDBC0" guiName="DatabaseReader" guiX="145" guiY="150" id="DATABASE_READER" type="DB_INPUT_TABLE">
+<attr name="sqlQuery"><![CDATA[SELECT app_id, name, positive_ratings, negative_ratings,
+  price, release_date
+FROM Game;]]></attr>
+</Node>
+<Node dbConnection="JDBC0" dbTable="DWGamePopularity" fieldMap="$app_id:=app_id;$name:=name;$positive_ratings:=positive_ratings;$negative_ratings:=negative_ratings;$price:=price;$release_date:=release_date;$month:=month;$avg_players:=avg_players;$peak_players:=peak_players;" guiName="DatabaseWriter" guiX="720" guiY="275" id="DATABASE_WRITER" type="DB_OUTPUT_TABLE"/>
+<Node guiName="ExtHashJoin" guiX="470" guiY="275" id="EXT_HASH_JOIN" ignoreCase="false" joinKey="$app_id=$appid" joinType="inner" slaveDuplicates="false" type="EXT_HASH_JOIN">
+<attr name="transform"><![CDATA[//#CTL2
+
+/**
+ * Transforms input record into output record.
+ *
+ * @return OK to send the record to the first output port, ALL to send it to all output ports, SKIP to skip it,
+ *         STOP to stop the processing, or the number of the output port to send the record to.
+ */
+function integer transform() {
+	$out.0.app_id = $in.0.app_id;
+	$out.0.name = $in.0.name;
+	$out.0.positive_ratings = $in.0.positive_ratings;
+	$out.0.negative_ratings = $in.0.negative_ratings;
+	$out.0.price = $in.0.price;
+	$out.0.release_date = $in.0.release_date;
+	$out.0.month = $in.1.month;
+	$out.0.avg_players = $in.1.avg_players;
+	$out.0.peak_players = $in.1.peak_players;
+
+	return ALL;
+}
+
+/**
+ * Called during component initialization.
+ *
+ * @return True on success. Returning false makes the initialization of the component fail.
+ */
+// function boolean init() {}
+
+/**
+ * Called during each graph run before the transform is executed. May be used to allocate and initialize resources
+ * required by the transform. All resources allocated within this method should be released
+ * by the postExecute() method.
+ */
+// function void preExecute() {}
+
+/**
+ * Called only if transform() throws an exception.
+ *
+ * @param errorMessage The error message describing the issue that occurred.
+ * @param stackTrace The stack trace providing details about the exception that occurred.
+ * @return The same kind of value as returned by transform().
+ */
+// function integer transformOnError(string errorMessage, string stackTrace) {}
+
+/**
+ * Called during each graph run after the entire transform was executed. Should be used to free any resources
+ * allocated within the preExecute() method.
+ */
+// function void postExecute() {}
+
+/**
+ * Called to return a user-defined error message when an error occurs.
+ *
+ * @return The error message.
+ */
+// function string getMessage() {}
+]]></attr>
+</Node>
+<Node charset="UTF-8" dataPolicy="strict" fileURL="${DATAIN_DIR}/ragequit-steam-2026-10.csv" guiName="FlatFileReader" guiX="145" guiY="375" id="FLAT_FILE_READER" quoteCharacter="&quot;" quotedStrings="true" skipRows="0" trim="true" type="FLAT_FILE_READER"/>
+<Edge fromNode="DATABASE_READER:0" guiBendpoints="" guiRouter="Manhattan" id="Edge2" inPort="Port 0 (driver)" metadata="Metadata0" outPort="Port 0 (out)" toNode="EXT_HASH_JOIN:0"/>
+<Edge fromNode="EXT_HASH_JOIN:0" guiBendpoints="" guiRouter="Manhattan" id="Edge5" inPort="Port 0 (in)" metadata="Metadata2" outPort="Port 0 (out)" toNode="DATABASE_WRITER:0"/>
+<Edge fromNode="FLAT_FILE_READER:0" guiBendpoints="" guiRouter="Manhattan" id="Edge3" inPort="Port 1 (slave)" metadata="Metadata1" outPort="Port 0 (output)" toNode="EXT_HASH_JOIN:1"/>
+</Phase>
+<Phase number="1">
+<Node dbConnection="JDBC0" guiName="DatabaseReader" guiX="145" guiY="625" id="DATABASE_READER1" type="DB_INPUT_TABLE">
+<attr name="sqlQuery"><![CDATA[SELECT *
+FROM DWGamePopularity;]]></attr>
+</Node>
+<Edge fromNode="DATABASE_READER1:0" guiBendpoints="" guiRouter="Manhattan" id="Edge6" inPort="Port 0 (input)" metadata="Metadata2" outPort="Port 0 (out)" toNode="SPREADSHEET_DATA_WRITER:0"/>
+</Phase>
+<Phase number="2">
+<Node existingSheetsActions="CLEAR_SHEETS" fileURL="${DATAOUT_DIR}/GamePopularity.xlsx" guiName="SpreadsheetDataWriter" guiX="395" guiY="625" id="SPREADSHEET_DATA_WRITER" sheet="Sheet1" type="SPREADSHEET_WRITER" writeMode="OVERWRITE_SHEET_IN_MEMORY">
+<attr name="mapping"><![CDATA[<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<mapping>
+    <globalAttributes>
+        <step>1</step>
+        <orientation>VERTICAL</orientation>
+        <writeHeader>true</writeHeader>
+    </globalAttributes>
+    <defaultSkip>1</defaultSkip>
+    <headerGroups>
+        <headerGroup skip="1">
+            <cloverField>app_id</cloverField>
+            <headerRanges>
+                <headerRange begin="A1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>name</cloverField>
+            <headerRanges>
+                <headerRange begin="B1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>positive_ratings</cloverField>
+            <headerRanges>
+                <headerRange begin="C1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>negative_ratings</cloverField>
+            <headerRanges>
+                <headerRange begin="D1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>price</cloverField>
+            <headerRanges>
+                <headerRange begin="E1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>release_date</cloverField>
+            <headerRanges>
+                <headerRange begin="F1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>month</cloverField>
+            <headerRanges>
+                <headerRange begin="G1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>avg_players</cloverField>
+            <headerRanges>
+                <headerRange begin="H1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>peak_players</cloverField>
+            <headerRanges>
+                <headerRange begin="I1"/>
+            </headerRanges>
+        </headerGroup>
+    </headerGroups>
+</mapping>
+]]></attr>
+</Node>
+</Phase>
+</Graph>

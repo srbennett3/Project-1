@@ -1,0 +1,1001 @@
+rank,appid,name,month,avg_players,peak_players,source
+1,730,Counter-Strike 2,2026-10,794348,1403865,ragequit
+2,570,Dota 2,2026-10,666008,1096115,ragequit
+3,578080,PUBG: BATTLEGROUNDS,2026-10,329573,817009,ragequit
+4,4115450,Phantom Blade Zero,2026-10,396595,774265,ragequit
+5,3393110,AION 2,2026-10,207590,391899,ragequit
+6,1867240,WARDOGS,2026-10,136570,336429,ragequit
+7,1172470,Apex Legends™,2026-10,95830,233670,ragequit
+8,1938090,Call of Duty®,2026-10,94654,227387,ragequit
+9,2676230,FiveM,2026-10,126360,205445,ragequit
+10,3419430,Bongo Cat,2026-10,144583,193600,ragequit
+11,892970,Valheim,2026-10,74841,189494,ragequit
+12,1091500,Cyberpunk 2077,2026-10,74374,187215,ragequit
+13,1808500,ARC Raiders,2026-10,79665,185425,ragequit
+14,1181000,UBERMOSH:OMEGA,2026-10,4456,172811,ragequit
+15,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,2026-10,84954,140388,ragequit
+16,2507950,Delta Force,2026-10,60502,135639,ragequit
+17,252490,Rust,2026-10,81381,133397,ragequit
+18,431960,Wallpaper Engine,2026-10,72932,126225,ragequit
+19,292030,The Witcher 3: Wild Hunt: Remastered,2026-10,46330,121000,ragequit
+20,1203620,Enshrouded,2026-10,47801,116766,ragequit
+21,1304930,The Outlast Trials,2026-10,20378,109006,ragequit
+22,236390,War Thunder,2026-10,51891,108042,ragequit
+23,440,Team Fortress 2,2026-10,77666,107635,ragequit
+24,1973530,Limbus Company,2026-10,34509,105744,ragequit
+25,413150,Stardew Valley,2026-10,50811,105184,ragequit
+26,230410,Warframe,2026-10,63739,104570,ragequit
+27,2868840,Slay the Spire 2,2026-10,57053,103754,ragequit
+28,553850,HELLDIVERS™ 2,2026-10,41393,99088,ragequit
+29,359550,Tom Clancy's Rainbow Six Siege,2026-10,55280,94200,ragequit
+30,2767030,Marvel Rivals,2026-10,46745,91131,ragequit
+31,2357570,Overwatch®,2026-10,53765,90004,ragequit
+32,4080220,EA SPORTS FC™ 27,2026-10,44591,87461,ragequit
+33,108600,Project Zomboid,2026-10,47174,82545,ragequit
+34,322170,Geometry Dash,2026-10,46253,80736,ragequit
+35,381210,Dead by Daylight,2026-10,49892,79988,ragequit
+36,271590,Grand Theft Auto V Legacy,2026-10,47512,79955,ragequit
+37,3240220,Grand Theft Auto V Enhanced,2026-10,42282,78641,ragequit
+38,4126040,Aniimo,2026-10,42912,77856,ragequit
+39,3678970,TBH: Task Bar Hero,2026-10,59074,77708,ragequit
+40,1142710,Total War: WARHAMMER III,2026-10,38016,77568,ragequit
+41,1623730,Palworld,2026-10,37812,77245,ragequit
+42,5335510,Moon Sweepers,2026-10,37391,77037,ragequit
+43,2807960,Battlefield™ 6,2026-10,36347,76774,ragequit
+44,1203220,NARAKA: BLADEPOINT,2026-10,24769,74231,ragequit
+45,322330,Don't Starve Together,2026-10,27516,72961,ragequit
+46,3241660,R.E.P.O.,2026-10,18600,71992,ragequit
+47,250900,The Binding of Isaac: Rebirth,2026-10,40967,70742,ragequit
+48,221100,DayZ,2026-10,36579,69831,ragequit
+49,1086940,Baldur's Gate 3,2026-10,37347,68983,ragequit
+50,438100,VRChat,2026-10,45391,65773,ragequit
+51,480,Spacewar,2026-10,35588,65096,ragequit
+52,394360,Hearts of Iron IV,2026-10,33743,62447,ragequit
+53,105600,Terraria,2026-10,31020,62216,ragequit
+54,2300320,Farming Simulator 25,2026-10,27528,60947,ragequit
+55,227300,Euro Truck Simulator 2,2026-10,28647,59006,ragequit
+56,1174180,Red Dead Redemption 2,2026-10,29818,53753,ragequit
+57,1364780,Street Fighter™ 6,2026-10,18508,51836,ragequit
+58,4001890,How to Fish,2026-10,11153,50571,ragequit
+59,550,Left 4 Dead 2,2026-10,26939,49962,ragequit
+60,2246340,Monster Hunter Wilds,2026-10,19512,48231,ragequit
+61,289070,Sid Meier’s Civilization® VI,2026-10,27061,47832,ragequit
+62,2054970,Dragon's Dogma 2,2026-10,20169,47583,ragequit
+63,294100,RimWorld,2026-10,29200,46764,ragequit
+64,489830,The Elder Scrolls V: Skyrim Special Edition,2026-10,26604,46463,ragequit
+65,284160,BeamNG.drive,2026-10,22622,46090,ragequit
+66,632360,Risk of Rain 2,2026-10,19172,46001,ragequit
+67,4623570,Deskrawl: Idle ARPG,2026-10,33498,45922,ragequit
+68,3219030,Planet Zoo 2,2026-10,17224,45101,ragequit
+69,2139460,Once Human,2026-10,20596,44458,ragequit
+70,1366800,Crosshair X,2026-10,30317,43873,ragequit
+71,3932890,Escape from Tarkov,2026-10,22781,43243,ragequit
+72,3259780,FINAL FANTASY RESONANCE,2026-10,23839,42885,ragequit
+73,251570,7 Days to Die,2026-10,21655,42884,ragequit
+74,261550,Mount & Blade II: Bannerlord,2026-10,22678,42704,ragequit
+75,2073620,Arena Breakout: Infinite,2026-10,24153,41428,ragequit
+76,1085660,Destiny 2,2026-10,24441,41097,ragequit
+77,1245620,ELDEN RING,2026-10,22700,40686,ragequit
+78,1281930,tModLoader,2026-10,19562,40661,ragequit
+79,4019220,Dressmaker,2026-10,20409,40559,ragequit
+80,4000,Garry's Mod,2026-10,22646,39022,ragequit
+81,3405690,EA SPORTS FC™ 26,2026-10,23277,38770,ragequit
+82,3321460,Crimson Desert Enhanced,2026-10,12595,38030,ragequit
+83,3551340,Football Manager 26,2026-10,20971,36611,ragequit
+84,218620,PAYDAY 2,2026-10,19421,35697,ragequit
+85,1222670,The Sims™ 4,2026-10,21394,35153,ragequit
+86,3493540,Transport Fever 3,2026-10,13006,34616,ragequit
+87,1158310,Crusader Kings III,2026-10,19039,34465,ragequit
+88,2399830,ARK: Survival Ascended,2026-10,19707,33994,ragequit
+89,252950,Rocket League,2026-10,18282,33091,ragequit
+90,1905180,OBS Studio,2026-10,19934,33042,ragequit
+91,594650,Hunt: Showdown 1896,2026-10,14940,32392,ragequit
+92,2073850,THE FINALS,2026-10,15263,32330,ragequit
+93,2584990,Shadowverse: Worlds Beyond,2026-10,5388,31982,ragequit
+94,2483190,Forza Horizon 6,2026-10,13132,31778,ragequit
+95,1326470,Sons Of The Forest,2026-10,9357,31574,ragequit
+96,2183900,"Warhammer 40,000: Space Marine 2",2026-10,15489,31478,ragequit
+97,582010,Monster Hunter: World,2026-10,12696,31342,ragequit
+98,2622380,ELDEN RING NIGHTREIGN,2026-10,12979,31286,ragequit
+99,2694490,Path of Exile 2,2026-10,14955,30095,ragequit
+100,2288340,ACE COMBAT 8: WINGS OF THEVE,2026-10,10237,29634,ragequit
+101,526870,Satisfactory,2026-10,16219,29606,ragequit
+102,813780,Age of Empires II: Definitive Edition,2026-10,18028,29152,ragequit
+103,1621690,Core Keeper,2026-10,8345,29129,ragequit
+104,4954910,Scam With Your Friends,2026-10,6660,28983,ragequit
+105,1374490,RuneScape: Dragonwilds,2026-10,12753,28630,ragequit
+106,3527290,PEAK,2026-10,13318,28627,ragequit
+107,1446780,MONSTER HUNTER RISE,2026-10,9781,28244,ragequit
+108,2344520,Diablo® IV,2026-10,12527,28031,ragequit
+109,216150,MapleStory,2026-10,15898,27434,ragequit
+110,3010850,Gears of War: E-Day,2026-10,8398,26529,ragequit
+111,1449850,Yu-Gi-Oh! Master Duel,2026-10,14179,26473,ragequit
+112,376210,The Isle,2026-10,17082,26322,ragequit
+113,552990,World of Warships,2026-10,8647,26310,ragequit
+114,427520,Factorio,2026-10,15268,26205,ragequit
+115,275850,No Man's Sky,2026-10,13104,26135,ragequit
+116,3164500,Schedule I,2026-10,10897,25750,ragequit
+117,1665460,eFootball™,2026-10,15310,25661,ragequit
+118,1771300,Kingdom Come: Deliverance II,2026-10,12406,25250,ragequit
+119,1818450,STALZONE,2026-10,10497,25164,ragequit
+120,739630,Phasmophobia,2026-10,11354,24535,ragequit
+121,766570,Russian Fishing 4,2026-10,13455,24341,ragequit
+122,1466860,Age of Empires IV: Anniversary Edition,2026-10,9277,24184,ragequit
+123,899770,Last Epoch,2026-10,7554,23951,ragequit
+124,2358720,Black Myth: Wukong,2026-10,8500,23898,ragequit
+125,39210,FINAL FANTASY XIV Online,2026-10,14516,23890,ragequit
+126,346110,ARK: Survival Evolved,2026-10,13392,23307,ragequit
+127,4891320,[WoG] War of Genesis: Idle Loot,2026-10,18701,23178,ragequit
+128,1974050,Torchlight: Infinite,2026-10,9953,23068,ragequit
+129,1049590,Eternal Return,2026-10,8779,22670,ragequit
+130,1426210,It Takes Two,2026-10,5400,22044,ragequit
+131,4231820,Castlevania: Belmont's Curse,2026-10,9087,21745,ragequit
+132,582660,Black Desert,2026-10,15896,21463,ragequit
+133,377160,Fallout 4,2026-10,12232,21146,ragequit
+134,1325860,VTube Studio,2026-10,10982,21144,ragequit
+135,3564740,Where Winds Meet,2026-10,10009,21134,ragequit
+136,4356430,NBA 2K27,2026-10,11768,20893,ragequit
+137,990080,Hogwarts Legacy,2026-10,9059,20821,ragequit
+138,2479810,Gray Zone Warfare,2026-10,7044,20708,ragequit
+139,4358690,Graveyard Keeper 2,2026-10,5833,19794,ragequit
+140,281990,Stellaris,2026-10,11016,19386,ragequit
+141,8930,Sid Meier's Civilization® V,2026-10,12756,19379,ragequit
+142,2252570,Football Manager 2024,2026-10,11939,19166,ragequit
+143,1172710,Dune: Awakening,2026-10,8733,18848,ragequit
+144,2050650,Resident Evil 4,2026-10,10024,18665,ragequit
+145,1057090,Ori and the Will of the Wisps,2026-10,4054,18652,ragequit
+146,629520,Soundpad,2026-10,11890,18585,ragequit
+147,1478500,Big Walk,2026-10,4060,18302,ragequit
+148,4078430,STAR WARS: Galactic Racer™,2026-10,6444,18052,ragequit
+149,304930,Unturned,2026-10,12140,17607,ragequit
+150,244210,Assetto Corsa,2026-10,9231,17332,ragequit
+151,3513350,Wuthering Waves,2026-10,8984,17160,ragequit
+152,2622000,Astral Party,2026-10,3328,17015,ragequit
+153,648800,Raft,2026-10,5911,16772,ragequit
+154,365670,Blender,2026-10,12674,16727,ragequit
+155,1874880,Arma Reforger,2026-10,8190,16583,ragequit
+156,949230,Cities: Skylines II,2026-10,8750,16300,ragequit
+157,3472040,NBA 2K26,2026-10,7496,16291,ragequit
+158,1868140,DAVE THE DIVER,2026-10,5855,16148,ragequit
+159,393380,Squad,2026-10,7801,16103,ragequit
+160,945360,Among Us,2026-10,6810,16051,ragequit
+161,1476970,IdleOn - The Idle RPG,2026-10,12566,15969,ragequit
+162,291550,Brawlhalla,2026-10,9383,15744,ragequit
+163,270880,American Truck Simulator,2026-10,8176,15664,ragequit
+164,4162040,Zenless Zone Zero,2026-10,7127,15607,ragequit
+165,513710,SCUM,2026-10,7776,15322,ragequit
+166,5155360,Hood Warfare 2,2026-10,2507,15258,ragequit
+167,701160,Kingdom Two Crowns,2026-10,4660,15160,ragequit
+168,1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,2026-10,6668,15080,ragequit
+169,1551360,Forza Horizon 5,2026-10,5756,14953,ragequit
+170,960090,Bloons TD 6,2026-10,9167,14952,ragequit
+171,236850,Europa Universalis IV,2026-10,8724,14821,ragequit
+172,3669870,CONTROL Resonant,2026-10,4893,14756,ragequit
+173,10,Counter-Strike,2026-10,8478,14636,ragequit
+174,242760,The Forest,2026-10,4722,14617,ragequit
+175,1942280,Brotato,2026-10,7156,14598,ragequit
+176,1859910,活俠傳,2026-10,4675,14538,ragequit
+177,1329410,雀魂麻將(MahjongSoul),2026-10,6035,14521,ragequit
+178,4252340,CPM 2,2026-10,7433,14477,ragequit
+179,2369390,Far Cry® 6,2026-10,4458,14143,ragequit
+180,1151340,Fallout 76,2026-10,7619,14115,ragequit
+181,457140,Oxygen Not Included,2026-10,7346,14003,ragequit
+182,239140,Dying Light,2026-10,4548,13999,ragequit
+183,1687950,Persona 5 Royal,2026-10,6170,13893,ragequit
+184,3659280,Off The Grid,2026-10,7732,13891,ragequit
+185,4025700,Heartopia,2026-10,7711,13797,ragequit
+186,1283970,YoloMouse - Cursor Changer,2026-10,9470,13658,ragequit
+187,815370,Green Hell,2026-10,4778,13619,ragequit
+188,2929250,over the hill,2026-10,5463,13420,ragequit
+189,2141910,Magic: The Gathering Arena,2026-10,9182,13411,ragequit
+190,3450310,Europa Universalis V,2026-10,6217,13331,ragequit
+191,1295660,Sid Meier's Civilization® VII,2026-10,7925,13111,ragequit
+192,1943950,Escape the Backrooms,2026-10,3710,13046,ragequit
+193,255710,Cities: Skylines,2026-10,7240,13026,ragequit
+194,3892270,Gamble With Your Friends,2026-10,4838,12881,ragequit
+195,306130,The Elder Scrolls® Online,2026-10,7624,12829,ragequit
+196,107410,Arma 3,2026-10,5845,12800,ragequit
+197,2001120,Split Fiction,2026-10,3433,12733,ragequit
+198,548430,Deep Rock Galactic,2026-10,5278,12625,ragequit
+199,3059520,F1® 25,2026-10,5381,12227,ragequit
+200,1260320,Party Animals,2026-10,4411,12219,ragequit
+201,1623660,MIR4,2026-10,10913,12108,ragequit
+202,1144200,Ready or Not,2026-10,5419,12044,ragequit
+203,728880,Overcooked! 2,2026-10,2870,12033,ragequit
+204,2638890,Onimusha: Way of the Sword,2026-10,4312,11891,ragequit
+205,2399420,Le Mans Ultimate,2026-10,3714,11854,ragequit
+206,583950,Artifact,2026-10,9046,11740,ragequit
+207,1454400,Cookie Clicker,2026-10,9519,11704,ragequit
+208,1407200,World of Tanks,2026-10,5847,11693,ragequit
+209,2221490,Tom Clancy’s The Division® 2,2026-10,6483,11669,ragequit
+210,646570,Slay the Spire,2026-10,6527,11651,ragequit
+211,3354750,skate.,2026-10,5998,11533,ragequit
+212,1361210,"Warhammer 40,000: Darktide",2026-10,6202,11530,ragequit
+213,3949040,RV There Yet?,2026-10,3585,11335,ragequit
+214,3557620,Blue Archive,2026-10,3490,11239,ragequit
+215,286160,Tabletop Simulator,2026-10,6040,10965,ragequit
+216,440900,Conan Exiles Enhanced,2026-10,6157,10897,ragequit
+217,814380,Sekiro™: Shadows Die Twice - GOTY Edition,2026-10,4962,10835,ragequit
+218,4656000,BOMBANANA!,2026-10,2823,10721,ragequit
+219,367520,Hollow Knight,2026-10,6237,10716,ragequit
+220,761890,Albion Online,2026-10,6900,10710,ragequit
+221,1238840,Battlefield™ 1,2026-10,4637,10558,ragequit
+222,2138720,REMATCH,2026-10,5155,10454,ragequit
+223,1465360,SnowRunner,2026-10,4680,10437,ragequit
+224,1030300,Hollow Knight: Silksong,2026-10,6025,10435,ragequit
+225,1248130,Farming Simulator 22,2026-10,4703,10426,ragequit
+226,2537590,Microsoft Flight Simulator 2024,2026-10,5534,10329,ragequit
+227,3224770,Umamusume: Pretty Derby,2026-10,5828,10259,ragequit
+228,2161700,Persona 3 Reload,2026-10,4306,10248,ragequit
+229,2567870,Chained Together,2026-10,2626,10244,ragequit
+230,3883570,Invokyr,2026-10,2540,10237,ragequit
+231,1607250,MY HERO ULTRA RUMBLE,2026-10,5794,10229,ragequit
+232,374320,DARK SOULS™ III,2026-10,4828,10015,ragequit
+233,529340,Victoria 3,2026-10,5450,9980,ragequit
+234,435150,Divinity: Original Sin 2 - Definitive Edition,2026-10,4254,9821,ragequit
+235,2016590,Dark and Darker,2026-10,4099,9804,ragequit
+236,2250040,Crosshair V2,2026-10,5284,9772,ragequit
+237,8710,STCC - The Game Demo Dedicated Server,2026-10,4033,9746,ragequit
+238,779340,Total War: THREE KINGDOMS,2026-10,4487,9653,ragequit
+239,1568590,Goose Goose Duck,2026-10,2844,9502,ragequit
+240,2887580,Active Matter,2026-10,4168,9459,ragequit
+241,1401590,Disney Dreamlight Valley,2026-10,4662,9388,ragequit
+242,2379780,Balatro,2026-10,7100,9375,ragequit
+243,2709570,Supermarket Together,2026-10,4637,9295,ragequit
+244,5245810,ForgeTax,2026-10,2214,9232,ragequit
+245,2763740,Revolution Idle,2026-10,7629,9231,ragequit
+246,3751260,The Blood of Dawnwalker,2026-10,3307,9216,ragequit
+247,2142790,Fields of Mistria,2026-10,4509,9112,ragequit
+248,2315040,火炬之光：无限,2026-10,3152,9102,ragequit
+249,246420,Kingdom Rush  - Tower Defense,2026-10,2079,9098,ragequit
+250,700330,SCP: Secret Laboratory,2026-10,3961,9051,ragequit
+251,3564400,ウマ娘 プリティーダービー,2026-10,3420,9049,ragequit
+252,1599340,Lost Ark,2026-10,5215,9038,ragequit
+253,2426960,Summoners War,2026-10,6009,9036,ragequit
+254,3595270,Call of Duty®: Modern Warfare® III,2026-10,3810,9020,ragequit
+255,34120,Aliens vs Predator Dedicated Server,2026-10,4096,9010,ragequit
+256,1149460,ICARUS,2026-10,4138,8989,ragequit
+257,243750,Source SDK Base 2013 Multiplayer,2026-10,4033,8918,ragequit
+258,1551980,Clive Barker's Hellraiser: Revival,2026-10,2454,8915,ragequit
+259,1363080,Manor Lords,2026-10,4660,8791,ragequit
+260,1285190,Borderlands 4,2026-10,4023,8722,ragequit
+261,3070070,TCG Card Shop Simulator,2026-10,4023,8662,ragequit
+262,812140,Assassin's Creed® Odyssey,2026-10,3719,8574,ragequit
+263,444200,World of Tanks Blitz,2026-10,4435,8563,ragequit
+264,1431300,SAND: Raiders of Sophie,2026-10,3038,8495,ragequit
+265,400750,Call to Arms - Gates of Hell: Ostfront,2026-10,4226,8462,ragequit
+266,2437170,SMITE 2,2026-10,5080,8445,ragequit
+267,3124540,Far Far West,2026-10,2684,8426,ragequit
+268,359320,Elite Dangerous,2026-10,4451,8383,ragequit
+269,1222140,Detroit: Become Human,2026-10,2863,8359,ragequit
+270,4968640,Japanese Ramen Simulator,2026-10,1870,8351,ragequit
+271,1903340,Clair Obscur: Expedition 33,2026-10,4195,8317,ragequit
+272,1920960,VPet,2026-10,4527,8271,ragequit
+273,499170,Order of the Sinking Star,2026-10,3943,8246,ragequit
+274,2186680,"Warhammer 40,000: Rogue Trader",2026-10,3951,8230,ragequit
+275,714010,Aimlabs,2026-10,4465,8202,ragequit
+276,976730,Halo: The Master Chief Collection,2026-10,3680,8197,ragequit
+277,2254990,Permafrost,2026-10,1603,8188,ragequit
+278,1238810,Battlefield™ V,2026-10,2974,8167,ragequit
+279,8770,RACE On - Demo: Dedicated Server,2026-10,3440,8130,ragequit
+280,4312190,CRACK,2026-10,4926,8130,ragequit
+281,2661300,Grounded 2,2026-10,4012,8116,ragequit
+282,219990,Grim Dawn,2026-10,3994,8094,ragequit
+283,4172450,The Hidden Ones,2026-10,891,8077,ragequit
+284,4704690,MECCHA CHAMELEON,2026-10,2913,8038,ragequit
+285,1172620,Sea of Thieves: 2026 Edition,2026-10,3459,7999,ragequit
+286,4225980,Trails in the Sky 2nd Chapter,2026-10,2298,7964,ragequit
+287,4164790,Survival Log,2026-10,3169,7935,ragequit
+288,3020510,Heroes' Vow: Three Kingdoms,2026-10,3535,7920,ragequit
+289,993090,Lossless Scaling,2026-10,4589,7910,ragequit
+290,232090,Killing Floor 2,2026-10,6012,7827,ragequit
+291,582290,Rest House,2026-10,,7814,ragequit
+292,63220,Monday Night Combat Dedicated Server,2026-10,3640,7812,ragequit
+293,1145360,Hades,2026-10,3522,7747,ragequit
+294,544810,KARDS - The WW2 Card Game,2026-10,2844,7730,ragequit
+295,2707930,Palia,2026-10,4186,7699,ragequit
+296,4212480,Ragnarok: The New World,2026-10,3323,7687,ragequit
+297,262060,Darkest Dungeon®,2026-10,4268,7674,ragequit
+298,1778820,TEKKEN 8,2026-10,4859,7659,ragequit
+299,4732690,Arknights: Endfield,2026-10,4021,7620,ragequit
+300,1783560,The Last Caretaker,2026-10,3152,7606,ragequit
+301,3167020,Escape from Duckov 逃离鸭科夫,2026-10,3360,7585,ragequit
+302,518790,theHunter: Call of the Wild™,2026-10,3796,7536,ragequit
+303,391220,Rise of the Tomb Raider™,2026-10,2048,7492,ragequit
+304,2325290,Sky: Children of the Light,2026-10,3429,7477,ragequit
+305,3105440,Heroes of Might and Magic: Olden Era,2026-10,3500,7464,ragequit
+306,477160,Human Fall Flat,2026-10,1382,7456,ragequit
+307,214950,Total War: ROME II - Emperor Edition,2026-10,4205,7417,ragequit
+308,1599600,PlateUp!,2026-10,2989,7390,ragequit
+309,4032350,EA SPORTS™ College Football 27,2026-10,3263,7343,ragequit
+310,534380,Dying Light 2 Stay Human: Reloaded Edition,2026-10,3367,7317,ragequit
+311,311210,Call of Duty®: Black Ops III,2026-10,3610,7270,ragequit
+312,2923300,Banana,2026-10,3480,7184,ragequit
+313,883710,Resident Evil 2,2026-10,4002,7180,ragequit
+314,1062090,Timberborn,2026-10,4116,7173,ragequit
+315,1066780,Transport Fever 2,2026-10,2860,7128,ragequit
+316,238960,Path of Exile,2026-10,4150,7123,ragequit
+317,447040,Watch_Dogs® 2,2026-10,2321,7107,ragequit
+318,12210,Grand Theft Auto IV: The Complete Edition,2026-10,3529,7082,ragequit
+319,70010,Dino D-Day - Dedicated Server,2026-10,3599,6986,ragequit
+320,2315050,We Were Here Tomorrow,2026-10,2340,6961,ragequit
+321,1817070,Marvel’s Spider-Man Remastered,2026-10,2894,6938,ragequit
+322,5019180,Epic Seven,2026-10,5583,6923,ragequit
+323,1009850,OVR Advanced Settings,2026-10,4365,6902,ragequit
+324,382030,Yargis - Space Melee - Dedicated Server,2026-10,3481,6897,ragequit
+325,872410,ROMANCE OF THE THREE KINGDOMS XIV,2026-10,3293,6880,ragequit
+326,3764200,Resident Evil Requiem,2026-10,3814,6842,ragequit
+327,379430,Kingdom Come: Deliverance,2026-10,3117,6830,ragequit
+328,977400,Cell to Singularity - Evolution Never Ends,2026-10,4993,6796,ragequit
+329,431730,Aseprite,2026-10,5602,6751,ragequit
+330,2445690,Lost Castle 2,2026-10,2170,6606,ragequit
+331,305620,The Long Dark,2026-10,3536,6586,ragequit
+332,3846830,Total War: SHOGUN 2 - Complete Edition,2026-10,1634,6577,ragequit
+333,1677280,Company of Heroes 3,2026-10,3285,6534,ragequit
+334,1876890,Wandering Sword,2026-10,2517,6500,ragequit
+335,1812620,DSX,2026-10,4705,6470,ragequit
+336,668580,Atomic Heart,2026-10,2765,6404,ragequit
+337,1145350,Hades II,2026-10,3457,6400,ragequit
+338,2444750,Shape of Dreams,2026-10,2179,6399,ragequit
+339,34330,Total War: SHOGUN 2,2026-10,3477,6395,ragequit
+340,985810,GrandChase,2026-10,3352,6371,ragequit
+341,1604270,Broken Arrow,2026-10,2776,6369,ragequit
+342,1966720,Lethal Company,2026-10,2781,6332,ragequit
+343,3489700,Stellar Blade™,2026-10,2275,6325,ragequit
+344,203160,Tomb Raider Game of the Year,2026-10,1715,6300,ragequit
+345,1617400,The Bazaar,2026-10,3785,6279,ragequit
+346,233860,Kenshi,2026-10,4086,6261,ragequit
+347,1284210,Guild Wars 2®,2026-10,3621,6200,ragequit
+348,1604030,V Rising,2026-10,3317,6160,ragequit
+349,2074920,The First Descendant,2026-10,3244,6147,ragequit
+350,1129580,Medieval Dynasty,2026-10,2822,6139,ragequit
+351,335300,DARK SOULS™ II: Scholar of the First Sin,2026-10,3129,6109,ragequit
+352,2552430,KINGDOM HEARTS -HD 1.5+2.5 ReMIX-,2026-10,2934,6096,ragequit
+353,933110,Age of Empires III: Definitive Edition,2026-10,3492,6092,ragequit
+354,1912410,Minecraft Dungeons II,2026-10,1736,6055,ragequit
+355,2215430,Ghost of Tsushima DIRECTOR'S CUT,2026-10,2856,6053,ragequit
+356,570940,DARK SOULS™: REMASTERED,2026-10,3126,6049,ragequit
+357,3008130,Dying Light: The Beast,2026-10,2405,6047,ragequit
+358,1468810,鬼谷八荒 Tale of Immortal,2026-10,2673,6041,ragequit
+359,1284190,The Planet Crafter,2026-10,3203,6036,ragequit
+360,4508340,NTE: Neverness to Everness,2026-10,2882,6012,ragequit
+361,304390,FOR HONOR™,2026-10,3284,6005,ragequit
+362,3199170,Blood Strike,2026-10,3781,5972,ragequit
+363,2185060,Two Point Museum,2026-10,1997,5964,ragequit
+364,880940,Pummel Party,2026-10,1713,5953,ragequit
+365,2406770,Bodycam,2026-10,2432,5913,ragequit
+366,1328670,Mass Effect™ Legendary Edition,2026-10,2520,5907,ragequit
+367,8500,EVE Online,2026-10,4137,5873,ragequit
+368,703080,Planet Zoo,2026-10,2810,5861,ragequit
+369,4700,Total War: MEDIEVAL II: Definitive Edition,2026-10,3315,5849,ragequit
+370,1659040,HITMAN World of Assassination,2026-10,3029,5830,ragequit
+371,264710,Subnautica,2026-10,2582,5822,ragequit
+372,3198850,Play Together,2026-10,3863,5819,ragequit
+373,1794680,Vampire Survivors,2026-10,3670,5792,ragequit
+374,1716740,Starfield,2026-10,3159,5759,ragequit
+375,4259190,Kingdom Rush 6: Genesis TD,2026-10,1600,5741,ragequit
+376,599140,Graveyard Keeper,2026-10,2293,5735,ragequit
+377,1366540,Dyson Sphere Program,2026-10,3030,5731,ragequit
+378,3768760,007 First Light,2026-10,2274,5676,ragequit
+379,48700,Mount & Blade: Warband,2026-10,3024,5650,ragequit
+380,1462040,FINAL FANTASY VII REMAKE INTERGRADE,2026-10,2119,5649,ragequit
+381,602960,Barotrauma,2026-10,2473,5643,ragequit
+382,2051620,Enlisted,2026-10,2960,5582,ragequit
+383,835570,Conqueror's Blade,2026-10,2237,5516,ragequit
+384,686060,Mewgenics,2026-10,3142,5507,ragequit
+385,699130,World War Z,2026-10,2267,5490,ragequit
+386,2531310,The Last of Us™ Part II Remastered,2026-10,2499,5489,ragequit
+387,2909400,FINAL FANTASY VII REBIRTH,2026-10,2559,5471,ragequit
+388,380600,Fishing Planet,2026-10,3095,5451,ragequit
+389,2436940,Sephiria,2026-10,2059,5421,ragequit
+390,568220,Lobotomy Corporation | Monster Management Simulation,2026-10,2054,5419,ragequit
+391,22380,Fallout: New Vegas,2026-10,3161,5409,ragequit
+392,1447430,小黑盒加速器,2026-10,2409,5389,ragequit
+393,4128580,BidKing:竞拍之王,2026-10,3253,5373,ragequit
+394,1286830,STAR WARS™: The Old Republic™,2026-10,3102,5361,ragequit
+395,2902720,SPAM,2026-10,2038,5293,ragequit
+396,552520,Far Cry® 5,2026-10,2130,5289,ragequit
+397,313120,Stranded Deep,2026-10,1371,5264,ragequit
+398,1282100,REMNANT II®,2026-10,1959,5256,ragequit
+399,3595230,Call of Duty®: Modern Warfare® II,2026-10,2802,5245,ragequit
+400,3679080,The Seven Deadly Sins: Origin,2026-10,1859,5236,ragequit
+401,588650,Dead Cells,2026-10,2576,5222,ragequit
+402,2828710,Valor Mortis,2026-10,1893,5216,ragequit
+403,244850,Space Engineers,2026-10,2715,5208,ragequit
+404,3818160,奇兽杂货铺,2026-10,3704,5160,ragequit
+405,3219630,Halloween: The Game,2026-10,2039,5156,ragequit
+406,1799840,Queen's Domain,2026-10,3532,5154,ragequit
+407,3841510,DYNASTY WARRIORS 3: Complete Edition Remastered,2026-10,1747,5151,ragequit
+408,2651280,Marvel's Spider-Man 2,2026-10,2279,5145,ragequit
+409,2536520,Diablo II: Resurrected: Infernal Edition,2026-10,3468,5113,ragequit
+410,5133900,Can 'Em All,2026-10,3122,5076,ragequit
+411,3940610,EA SPORTS™ Madden NFL 27,2026-10,2555,5063,ragequit
+412,5238690,Idle Legions,2026-10,4439,5039,ragequit
+413,4282500,hololive Dreams,2026-10,2343,4999,ragequit
+414,1167630,Teardown,2026-10,2354,4992,ragequit
+415,3405340,Megabonk,2026-10,2830,4990,ragequit
+416,2223980,Nomad Drive,2026-10,2534,4984,ragequit
+417,2429640,Throne and Liberty,2026-10,2326,4975,ragequit
+418,2071280,Ravenswatch,2026-10,1667,4967,ragequit
+419,2670630,Supermarket Simulator,2026-10,2723,4937,ragequit
+420,3159330,Assassin’s Creed Shadows,2026-10,1947,4929,ragequit
+421,3026450,Deadly Days: Roadtrip,2026-10,935,4923,ragequit
+422,1273400,Construction Simulator,2026-10,1262,4913,ragequit
+423,2336220,Feed the Cups,2026-10,1772,4912,ragequit
+424,3301060,Desktop Mate,2026-10,3479,4905,ragequit
+425,1267910,Melvor Idle,2026-10,3687,4899,ragequit
+426,1190970,House Flipper 2,2026-10,2674,4897,ragequit
+427,2333000,Silver Pines,2026-10,2227,4897,ragequit
+428,3722330,Shift At Midnight,2026-10,1725,4894,ragequit
+429,2747330,Species: Unknown,2026-10,1025,4867,ragequit
+430,5195600,QuestAway,2026-10,4182,4865,ragequit
+431,460930,Tom Clancy's Ghost Recon® Wildlands,2026-10,2348,4864,ragequit
+432,2379740,Wizardry Variants Daphne,2026-10,2130,4858,ragequit
+433,2208920,Assassin's Creed Valhalla,2026-10,2184,4839,ragequit
+434,2764370,星之翼,2026-10,1113,4830,ragequit
+435,1449690,The Walking Dead: The Telltale Definitive Series,2026-10,2100,4827,ragequit
+436,1962700,Subnautica 2,2026-10,2074,4821,ragequit
+437,5228920,Brick by Brick: Tidy Up the Small Town!,2026-10,2536,4745,ragequit
+438,3548580,Chill with You : Lo-Fi Story,2026-10,2392,4735,ragequit
+439,686810,Hell Let Loose,2026-10,2218,4733,ragequit
+440,962130,Grounded,2026-10,1906,4672,ragequit
+441,3041230,Windrose,2026-10,2061,4665,ragequit
+442,3024130,PAO PAO,2026-10,2069,4657,ragequit
+443,2669320,EA SPORTS FC 25,2026-10,2714,4653,ragequit
+444,824270,KovaaK's,2026-10,3077,4599,ragequit
+445,916440,Anno 1800,2026-10,2054,4586,ragequit
+446,1313140,Cult of the Lamb,2026-10,2299,4584,ragequit
+447,268500,XCOM® 2,2026-10,2922,4569,ragequit
+448,958260,DEAD OR ALIVE Xtreme Venus Vacation,2026-10,1581,4569,ragequit
+449,1371980,No Rest for the Wicked,2026-10,1879,4551,ragequit
+450,690830,Foundation,2026-10,2140,4547,ragequit
+451,3981100,Leaf it Alone,2026-10,660,4544,ragequit
+452,387990,Scrap Mechanic,2026-10,1980,4533,ragequit
+453,1888930,The Last of Us™ Part I,2026-10,1845,4531,ragequit
+454,1229490,ULTRAKILL,2026-10,2464,4522,ragequit
+455,1593500,God of War,2026-10,2068,4489,ragequit
+456,1250410,Microsoft Flight Simulator (2020) 40th Anniversary Edition,2026-10,2571,4475,ragequit
+457,784150,Workers & Resources: Soviet Republic,2026-10,2330,4475,ragequit
+458,220200,Kerbal Space Program,2026-10,2677,4460,ragequit
+459,240,Counter-Strike: Source,2026-10,2385,4451,ragequit
+460,3427660,Waifusitter 🔞 - Furry Collection,2026-10,1202,4446,ragequit
+461,3183760,SpeedRunners 2: King of Speed,2026-10,2010,4444,ragequit
+462,2075800,STAR WARS Zero Company™,2026-10,1832,4439,ragequit
+463,1118200,People Playground,2026-10,1886,4431,ragequit
+464,805550,Assetto Corsa Competizione,2026-10,2020,4367,ragequit
+465,3861430,Bongo Waifu,2026-10,2217,4306,ragequit
+466,3065800,Marathon,2026-10,2342,4305,ragequit
+467,5084200,Task Bar Cube,2026-10,4106,4303,ragequit
+468,1677740,Stumble Guys,2026-10,2089,4274,ragequit
+469,427410,Abiotic Factor,2026-10,2528,4270,ragequit
+470,3569420,Chained Beasts,2026-10,1562,4251,ragequit
+471,2878980,NBA 2K25,2026-10,1954,4236,ragequit
+472,2948190,World of Sea Battle,2026-10,2010,4232,ragequit
+473,4282780,Duelist: Idle Expedition,2026-10,2704,4227,ragequit
+474,3590,Plants vs. Zombies GOTY Edition,2026-10,2466,4216,ragequit
+475,1258080,Shop Titans,2026-10,3026,4199,ragequit
+476,392160,X4: Foundations,2026-10,2460,4196,ragequit
+477,1297900,Gothic 1 Remake,2026-10,1623,4193,ragequit
+478,1477830,HudSight - crosshair overlay,2026-10,2003,4190,ragequit
+479,4364930,Birb,2026-10,3163,4175,ragequit
+480,1482520,Space Station 14 Playtest,2026-10,2630,4163,ragequit
+481,1671210,DELTARUNE,2026-10,2188,4139,ragequit
+482,325610,Total War: ATTILA,2026-10,2174,4131,ragequit
+483,49520,Borderlands 2,2026-10,2240,4130,ragequit
+484,2456740,inZOI,2026-10,2316,4124,ragequit
+485,2273430,BlazBlue Entropy Effect,2026-10,1206,4116,ragequit
+486,3511030,Mini Cozy Room : Lo-Fi,2026-10,2618,4109,ragequit
+487,1997040,MARVEL SNAP,2026-10,2303,4102,ragequit
+488,613100,House Flipper,2026-10,1877,4094,ragequit
+489,784080,MechWarrior 5: Mercenaries,2026-10,1937,4087,ragequit
+490,2322010,God of War Ragnarök,2026-10,2033,4082,ragequit
+491,644930,They Are Billions,2026-10,2259,4081,ragequit
+492,4817620,再再启程 One Way Tickets,2026-10,1056,4070,ragequit
+493,231430,Company of Heroes 2,2026-10,2133,4043,ragequit
+494,655500,MX Bikes,2026-10,2357,4034,ragequit
+495,505460,Foxhole,2026-10,1583,4026,ragequit
+496,356190,Middle-earth™: Shadow of War™,2026-10,2179,4020,ragequit
+497,1850570,DEATH STRANDING DIRECTOR'S CUT,2026-10,1687,3993,ragequit
+498,1488490,Nivalis Nights,2026-10,1380,3984,ragequit
+499,1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,2026-10,2322,3977,ragequit
+500,208650,Batman™: Arkham Knight,2026-10,2148,3968,ragequit
+501,2471100,Unnamed Space Idle,2026-10,3370,3961,ragequit
+502,3419520,Quarantine Zone: The Last Check,2026-10,1452,3933,ragequit
+503,1196590,Resident Evil Village,2026-10,2142,3932,ragequit
+504,1256670,Library Of Ruina,2026-10,1809,3927,ragequit
+505,4564320,With Your Coworker,2026-10,3036,3881,ragequit
+506,357070,UBERMOSH,2026-10,111,3878,ragequit
+507,2231380,Tom Clancy's Ghost Recon® Breakpoint,2026-10,1885,3860,ragequit
+508,870780,CONTROL Ultimate Edition,2026-10,1617,3833,ragequit
+509,552500,Warhammer: Vermintide 2,2026-10,1815,3814,ragequit
+510,4557380,Batomon Showdown,2026-10,1702,3810,ragequit
+511,5258340,One Million Coins,2026-10,1602,3795,ragequit
+512,1068820,OVR Toolkit - Desktop Overlay,2026-10,1810,3784,ragequit
+513,4842670,PC FISH: Taskbar Aquarium,2026-10,2374,3784,ragequit
+514,3247750,Mycopunk,2026-10,1633,3761,ragequit
+515,286690,METRO 2033 Redux,2026-10,1368,3760,ragequit
+516,977950,A Dance of Fire and Ice,2026-10,1447,3754,ragequit
+517,3024040,Stronghold Crusader: Definitive Edition,2026-10,1680,3746,ragequit
+518,3478870,GeoGuessr Steam Edition,2026-10,1737,3731,ragequit
+519,1594320,Captain of Industry,2026-10,1983,3716,ragequit
+520,3669570,Alchemy Factory,2026-10,1571,3704,ragequit
+521,221380,Age of Empires II (Retired),2026-10,2411,3696,ragequit
+522,1173510,XSOverlay,2026-10,1826,3687,ragequit
+523,1934680,Age of Mythology: Retold,2026-10,1916,3684,ragequit
+524,2827200,MIMESIS,2026-10,805,3671,ragequit
+525,2475460,SOS OPS!,2026-10,811,3658,ragequit
+526,5020310,Dub Together,2026-10,1079,3656,ragequit
+527,2835570,Buckshot Roulette,2026-10,1255,3649,ragequit
+528,2081880,Kathana,2026-10,3150,3643,ragequit
+529,2904000,The Spell Brigade,2026-10,1627,3591,ragequit
+530,10500,Total War: EMPIRE: Definitive Edition,2026-10,2098,3585,ragequit
+531,1891700,Tap Ninja - Idle game,2026-10,2944,3574,ragequit
+532,4267800,塔防山贼模拟器,2026-10,2622,3573,ragequit
+533,3061570,Persona5: The Phantom X,2026-10,1645,3568,ragequit
+534,3299050,No Such Place,2026-10,1001,3567,ragequit
+535,1259420,Days Gone,2026-10,1757,3561,ragequit
+536,4108000,Machine Party,2026-10,951,3548,ragequit
+537,508440,Totally Accurate Battle Simulator,2026-10,1881,3547,ragequit
+538,1147690,NGU IDLE,2026-10,2940,3536,ragequit
+539,2087540,Escape from Playtime,2026-10,1020,3534,ragequit
+540,397540,Borderlands 3,2026-10,1729,3527,ragequit
+541,400040,ShareX,2026-10,2708,3512,ragequit
+542,1293830,Forza Horizon 4,2026-10,1627,3501,ragequit
+543,881020,Granblue Fantasy: Relink,2026-10,1485,3484,ragequit
+544,582160,Assassin's Creed® Origins,2026-10,1382,3478,ragequit
+545,2124120,SULFUR,2026-10,1733,3442,ragequit
+546,2027330,GoreBox,2026-10,1096,3427,ragequit
+547,2225070,Trackmania,2026-10,1411,3426,ragequit
+548,3948120,Scritchy Scratchy,2026-10,1673,3420,ragequit
+549,1222680,Need for Speed™ Heat,2026-10,1607,3417,ragequit
+550,881100,Noita,2026-10,2018,3395,ragequit
+551,2352620,Fellowship,2026-10,1107,3382,ragequit
+552,1669000,Age of Wonders 4,2026-10,1827,3375,ragequit
+553,620,Portal 2,2026-10,1568,3372,ragequit
+554,268910,Cuphead,2026-10,1825,3371,ragequit
+555,3751950,Assassin's Creed Black Flag Resynced,2026-10,1502,3367,ragequit
+556,219740,Don't Starve,2026-10,1489,3357,ragequit
+557,323190,Frostpunk,2026-10,1670,3357,ragequit
+558,601510,Yu-Gi-Oh! Duel Links,2026-10,2125,3307,ragequit
+559,418370,Resident Evil 7 Biohazard,2026-10,1734,3287,ragequit
+560,3905010,ONE PIECE: Grand Gourmet,2026-10,1718,3280,ragequit
+561,750920,Shadow of the Tomb Raider: Definitive Edition,2026-10,1114,3279,ragequit
+562,3213850,gogh: Focus with Your Avatar,2026-10,1999,3276,ragequit
+563,3164330,Infinity Nikki,2026-10,1182,3274,ragequit
+564,463530,Empires of the Undergrowth,2026-10,1498,3265,ragequit
+565,4715160,Finals Week ✍🏻,2026-10,1679,3257,ragequit
+566,2679460,Metaphor: ReFantazio,2026-10,1584,3250,ragequit
+567,1566200,Tape to Tape,2026-10,1333,3247,ragequit
+568,1206560,WorldBox - God Simulator,2026-10,1982,3245,ragequit
+569,361420,ASTRONEER,2026-10,1475,3232,ragequit
+570,3553500,SIGame,2026-10,689,3208,ragequit
+571,2764460,Sandustry,2026-10,1546,3200,ragequit
+572,3280350,DEATH STRANDING 2: ON THE BEACH,2026-10,1377,3197,ragequit
+573,504230,Celeste,2026-10,1875,3184,ragequit
+574,1343400,RuneScape ®,2026-10,2048,3173,ragequit
+575,2384580,DYNASTY WARRIORS: ORIGINS,2026-10,1090,3165,ragequit
+576,351860,Cultures - Northland,2026-10,231,3158,ragequit
+577,669330,Mechabellum,2026-10,1697,3151,ragequit
+578,1044720,Farthest Frontier,2026-10,1581,3151,ragequit
+579,632810,Soundpad Demo,2026-10,1492,3128,ragequit
+580,3850550,Isekai: Waifu Overlord,2026-10,2428,3121,ragequit
+581,2688950,Planet Coaster 2,2026-10,1435,3113,ragequit
+582,404790,Godot Engine,2026-10,2176,3110,ragequit
+583,412220,DDNet,2026-10,1558,3091,ragequit
+584,405640,Pony Island,2026-10,600,3087,ragequit
+585,4069520,Super Battle Golf,2026-10,783,3085,ragequit
+586,3474900,Anima Engine,2026-10,1970,3069,ragequit
+587,1527950,Wartales,2026-10,1492,3059,ragequit
+588,4201710,Meow My Crop!,2026-10,1339,3040,ragequit
+589,1128810,RISK: Global Domination,2026-10,1885,3039,ragequit
+590,774801,Crab Champions,2026-10,769,3027,ragequit
+591,1483870,Draw & Guess,2026-10,462,3022,ragequit
+592,1158160,Coral Island,2026-10,1661,3020,ragequit
+593,4643090,The NOexistenceN of Lilith,2026-10,1751,3019,ragequit
+594,4197610,Librarian: Tidy Up the Arcane Library!,2026-10,1568,3018,ragequit
+595,1546320,Your Chronicle,2026-10,2582,3012,ragequit
+596,3812600,ReStory: Chill Electronics Repairs,2026-10,1301,3008,ragequit
+597,238320,Outlast,2026-10,1030,3000,ragequit
+598,1029690,Sniper Elite 5,2026-10,1373,2991,ragequit
+599,1672970,Minecraft Dungeons,2026-10,986,2987,ragequit
+600,1904540,Football Manager 2023,2026-10,1859,2978,ragequit
+601,5088440,Rip It! Card Collector,2026-10,1915,2975,ragequit
+602,292000,No More Room in Hell 2,2026-10,1534,2944,ragequit
+603,1180380,Stay Out,2026-10,1335,2914,ragequit
+604,1084160,Jagged Alliance 3,2026-10,1106,2897,ragequit
+605,1331550,Big Ambitions,2026-10,1242,2891,ragequit
+606,3308670,GIRLS' FRONTLINE 2: EXILIUM,2026-10,743,2883,ragequit
+607,4952980,My Party Is Grinding,2026-10,1920,2864,ragequit
+608,1466060,Tainted Grail: The Fall of Avalon,2026-10,1279,2855,ragequit
+609,459820,Crush Crush,2026-10,1186,2848,ragequit
+610,391540,Undertale,2026-10,1655,2840,ragequit
+611,1787090,MyDockFinder,2026-10,1702,2838,ragequit
+612,3274580,Anno 117: Pax Romana,2026-10,1255,2836,ragequit
+613,3293260,Waterpark Simulator,2026-10,1233,2825,ragequit
+614,3609080,StarSavior,2026-10,1394,2824,ragequit
+615,1627720,Lies of P,2026-10,1354,2821,ragequit
+616,785890,Hexologic,2026-10,1806,2821,ragequit
+617,877280,SAO Utils 2: Progressive,2026-10,1585,2816,ragequit
+618,4128400,eBaseball™: PRO SPIRIT,2026-10,1371,2802,ragequit
+619,3231090,Amarillo's Butt Slapper,2026-10,944,2792,ragequit
+620,458710,Kingdom Rush Frontiers - Tower Defense,2026-10,872,2787,ragequit
+621,2420110,Horizon Forbidden West™ Complete Edition,2026-10,1328,2784,ragequit
+622,1812450,Bellwright,2026-10,1330,2763,ragequit
+623,3279780,Horizon Walker,2026-10,1025,2759,ragequit
+624,585420,Trailmakers,2026-10,1369,2755,ragequit
+625,976310,Mortal Kombat11,2026-10,1374,2738,ragequit
+626,2698940,The Crew Motorfest,2026-10,1195,2730,ragequit
+627,1971870,Mortal Kombat 1,2026-10,1263,2712,ragequit
+628,220,Half-Life 2,2026-10,1493,2689,ragequit
+629,298110,Far Cry® 4,2026-10,1220,2689,ragequit
+630,2918150,ONE PIECE Bounty Rush,2026-10,1434,2684,ragequit
+631,588430,Fallout Shelter,2026-10,1523,2676,ragequit
+632,2737070,Crime Simulator,2026-10,868,2672,ragequit
+633,252530,OMSI 2: Steam Edition,2026-10,1106,2671,ragequit
+634,934700,Dead Island 2,2026-10,1125,2659,ragequit
+635,1824220,Chivalry 2,2026-10,1555,2641,ragequit
+636,1766060,HumanitZ,2026-10,1280,2628,ragequit
+637,1243830,Overcooked! All You Can Eat,2026-10,672,2594,ragequit
+638,287700,METAL GEAR SOLID V: THE PHANTOM PAIN,2026-10,1449,2590,ragequit
+639,412020,Metro Exodus,2026-10,1127,2582,ragequit
+640,3117820,Sultan's Game,2026-10,1025,2575,ragequit
+641,221040,Resident Evil 6,2026-10,1330,2574,ragequit
+642,2229850,Command & Conquer Red Alert™ 2 and Yuri’s Revenge™,2026-10,1562,2571,ragequit
+643,365360,Battle Brothers,2026-10,1576,2567,ragequit
+644,2749950,Esports Manager 2026,2026-10,1297,2565,ragequit
+645,1119730,"Ranch Simulator: Build, Hunt, Farm",2026-10,828,2564,ragequit
+646,1237970,Titanfall® 2,2026-10,1193,2560,ragequit
+647,1282270,Strinova,2026-10,1226,2544,ragequit
+648,1336490,Against the Storm,2026-10,1437,2544,ragequit
+649,1732430,Neighbors: Suburban Warfare,2026-10,877,2540,ragequit
+650,3413340,Wallpaper Play,2026-10,1604,2529,ragequit
+651,386180,Crossout Remastered,2026-10,1170,2510,ragequit
+652,2646460,Soulmask,2026-10,1327,2508,ragequit
+653,1683150,Railroader,2026-10,931,2484,ragequit
+654,2625420,Drive Beyond Horizons,2026-10,1033,2479,ragequit
+655,3643930,March of Giants Playtest,2026-10,948,2475,ragequit
+656,924970,Back 4 Blood,2026-10,951,2468,ragequit
+657,1092790,Inscryption,2026-10,1126,2467,ragequit
+658,601150,Devil May Cry 5,2026-10,1131,2456,ragequit
+659,495420,State of Decay 2: Juggernaut Edition,2026-10,1302,2454,ragequit
+660,2486820,Sonic Racing: CrossWorlds,2026-10,741,2452,ragequit
+661,1857950,VEIN,2026-10,1155,2445,ragequit
+662,21690,Resident Evil 5,2026-10,1354,2433,ragequit
+663,1189490,觅长生,2026-10,1104,2418,ragequit
+664,3452720,Realm of Taiwu,2026-10,699,2411,ragequit
+665,1240440,Halo Infinite,2026-10,1156,2410,ragequit
+666,787860,Farming Simulator 19,2026-10,1154,2401,ragequit
+667,767560,War Robots,2026-10,1366,2384,ragequit
+668,2987800,Madoka Magica Magia Exedra,2026-10,1197,2378,ragequit
+669,2235200,Neon Abyss 2,2026-10,848,2377,ragequit
+670,431240,Golf With Your Friends,2026-10,882,2377,ragequit
+671,516750,My Summer Car,2026-10,1171,2377,ragequit
+672,360430,Mafia III: Definitive Edition,2026-10,1219,2376,ragequit
+673,627690,Idle Champions of the Forgotten Realms,2026-10,1978,2371,ragequit
+674,1737870,REKA,2026-10,847,2358,ragequit
+675,3867170,Sengoku Rance,2026-10,835,2357,ragequit
+676,1190000,Car Mechanic Simulator 2021,2026-10,1204,2355,ragequit
+677,1066890,Automobilista 2,2026-10,954,2348,ragequit
+678,625960,Stoneshard,2026-10,1310,2329,ragequit
+679,1419170,My Singing Monsters,2026-10,1264,2326,ragequit
+680,2732960,Command & Conquer™ Generals Zero Hour,2026-10,1321,2324,ragequit
+681,1286220,Sea Power : Naval Combat in the Missile Age,2026-10,1330,2322,ragequit
+682,1336980,NOBUNAGA'S AMBITION: Awakening,2026-10,1136,2322,ragequit
+683,2138710,Sifu,2026-10,867,2311,ragequit
+684,1449560,Metro Exodus Enhanced Edition,2026-10,1079,2298,ragequit
+685,3681010,Nioh 3,2026-10,868,2297,ragequit
+686,1013320,Firestone: Idle Clicker Online RPG,2026-10,1839,2290,ragequit
+687,4096830,S.O.N.A.R. - Submarine Operators Not Actually Ready,2026-10,1363,2285,ragequit
+688,312520,Rain World,2026-10,1205,2282,ragequit
+689,961200,Predecessor,2026-10,1337,2282,ragequit
+690,1139980,Travellers Rest,2026-10,1033,2275,ragequit
+691,1237950,STAR WARS™ Battlefront™ II,2026-10,997,2275,ragequit
+692,3079210,Hell Let Loose: Vietnam,2026-10,981,2270,ragequit
+693,3400960,Oaken Tower,2026-10,1176,2268,ragequit
+694,297000,Heroes® of Might & Magic® III - HD Edition,2026-10,1274,2266,ragequit
+695,1782210,Crab Game,2026-10,964,2264,ragequit
+696,466560,Northgard: Definitive Edition,2026-10,1208,2263,ragequit
+697,2072560,DRAGON BALL GEKISHIN SQUADRA,2026-10,1125,2255,ragequit
+698,8800,Civilization IV: Beyond the Sword,2026-10,1449,2252,ragequit
+699,573090,Stormworks: Build and Rescue,2026-10,1170,2252,ragequit
+700,2808930,Lust Goddess,2026-10,1592,2249,ragequit
+701,4056970,Live Wallpaper,2026-10,1310,2240,ragequit
+702,243470,Watch_Dogs™,2026-10,899,2238,ragequit
+703,3645890,GONE Fishing,2026-10,822,2235,ragequit
+704,2772750,Age of History 3,2026-10,900,2234,ragequit
+705,2455640,Romancing SaGa 2: Revenge of the Seven,2026-10,715,2230,ragequit
+706,1029780,Going Medieval,2026-10,1235,2227,ragequit
+707,1669980,Volcano Princess,2026-10,464,2226,ragequit
+708,2000950,Call of Duty®: Modern Warfare®,2026-10,1148,2225,ragequit
+709,1367080,MOBILE SUIT GUNDAM BATTLE OPERATION 2,2026-10,759,2223,ragequit
+710,260160,The Last Tinker™: City of Colors,2026-10,163,2219,ragequit
+711,838350,The Scroll of Taiwu : Beyond The Dome,2026-10,920,2218,ragequit
+712,2141730,Backrooms: Escape Together,2026-10,794,2217,ragequit
+713,3202030,龙胤立志传,2026-10,959,2215,ragequit
+714,753640,Outer Wilds,2026-10,1156,2214,ragequit
+715,72850,The Elder Scrolls V: Skyrim,2026-10,1165,2209,ragequit
+716,2397300,Half Sword,2026-10,1347,2208,ragequit
+717,1659420,UNCHARTED™: Legacy of Thieves Collection,2026-10,882,2205,ragequit
+718,1384160,GUILTY GEAR -STRIVE-,2026-10,1261,2205,ragequit
+719,1274570,DEVOUR,2026-10,708,2193,ragequit
+720,1335200,Action Taimanin,2026-10,832,2185,ragequit
+721,4671380,Scapewatch: Idle MMO,2026-10,1755,2185,ragequit
+722,1588550,Cairn,2026-10,604,2182,ragequit
+723,3470960,Tales of Eternia Remastered,2026-10,788,2182,ragequit
+724,389430,Knight Online,2026-10,1966,2180,ragequit
+725,2427700,Backpack Battles,2026-10,1302,2177,ragequit
+726,492720,Tropico 6,2026-10,1009,2169,ragequit
+727,3910,Sid Meier's Civilization® III Complete,2026-10,1410,2168,ragequit
+728,2958130,Jurassic World Evolution 3,2026-10,1025,2166,ragequit
+729,2897580,Idle Hero TD - Tower Defense RPG,2026-10,1899,2163,ragequit
+730,2321470,Deep Rock Galactic: Survivor,2026-10,1334,2161,ragequit
+731,3556750,"Warhammer 40,000: Dawn of War - Definitive Edition",2026-10,1142,2159,ragequit
+732,2290180,Riders Republic,2026-10,632,2157,ragequit
+733,200210,Realm of the Mad God Exalt,2026-10,1163,2157,ragequit
+734,552100,Brick Rigs,2026-10,1034,2153,ragequit
+735,1636440,SILENT HILL: Townfall,2026-10,808,2148,ragequit
+736,744900,Dead Frontier 2,2026-10,1049,2144,ragequit
+737,2909110,Nuclear Nightmare,2026-10,526,2134,ragequit
+738,4005870,FreshWomen - Season 3,2026-10,1629,2131,ragequit
+739,2968420,PowerWash Simulator 2,2026-10,1195,2129,ragequit
+740,3058630,Assetto Corsa EVO,2026-10,871,2127,ragequit
+741,632470,Disco Elysium - The Final Cut,2026-10,1177,2123,ragequit
+742,454650,DRAGON BALL XENOVERSE 2,2026-10,1032,2122,ragequit
+743,1343370,Old School RuneScape,2026-10,1405,2116,ragequit
+744,34030,Total War: NAPOLEON: Definitive Edition,2026-10,1225,2114,ragequit
+745,1569580,Blue Prince,2026-10,1000,2112,ragequit
+746,2642680,Half Sword Demo,2026-10,1247,2097,ragequit
+747,32470,STAR WARS™ Empire at War - Gold Pack,2026-10,1276,2096,ragequit
+748,1774580,STAR WARS Jedi: Survivor™,2026-10,959,2096,ragequit
+749,1971650,OCTOPATH TRAVELER II,2026-10,801,2094,ragequit
+750,952060,Resident Evil 3,2026-10,1165,2088,ragequit
+751,363970,Clicker Heroes,2026-10,1633,2086,ragequit
+752,1118520,Paralives,2026-10,918,2083,ragequit
+753,2059170,Quasimorph,2026-10,1097,2079,ragequit
+754,1201240,BLEACH Brave Souls,2026-10,1181,2076,ragequit
+755,3195790,White Knuckle,2026-10,837,2071,ragequit
+756,1404210,Red Dead Online,2026-10,567,2069,ragequit
+757,2871520,Deep Dish Dungeon,2026-10,948,2068,ragequit
+758,3314580,Trash Day,2026-10,822,2065,ragequit
+759,1649080,Two Point Campus,2026-10,753,2059,ragequit
+760,2062430,BALL x PIT,2026-10,1076,2055,ragequit
+761,211500,RaceRoom Racing Experience,2026-10,783,2054,ragequit
+762,5189500,A Place for Every Potion,2026-10,1633,2042,ragequit
+763,35140,Batman: Arkham Asylum Game of the Year Edition,2026-10,971,2040,ragequit
+764,280680,Krita,2026-10,1419,2038,ragequit
+765,1973710,ヘブンバーンズレッド,2026-10,1077,2034,ragequit
+766,433340,Slime Rancher,2026-10,1062,2028,ragequit
+767,2840770,Avatar: Frontiers of Pandora™,2026-10,907,2016,ragequit
+768,502500,ACE COMBAT™ 7: SKIES UNKNOWN,2026-10,873,2014,ragequit
+769,4384550,Call of Duty®: Black Ops 6,2026-10,1173,2010,ragequit
+770,5027520,Megastore: Tidy Up Together,2026-10,1002,2006,ragequit
+771,2452280,Mecha BREAK,2026-10,813,2003,ragequit
+772,2418520,Farm Together 2,2026-10,1118,2002,ragequit
+773,4209920,不问凡尘,2026-10,663,2001,ragequit
+774,1113000,Persona 4 Golden,2026-10,1055,1999,ragequit
+775,438040,Shakes and Fidget,2026-10,1091,1994,ragequit
+776,3357650,PRAGMATA,2026-10,879,1991,ragequit
+777,2592160,Dispatch,2026-10,1038,1991,ragequit
+778,2135150,Elin,2026-10,1167,1990,ragequit
+779,3195440,Welcome to Elderfield,2026-10,907,1985,ragequit
+780,2104890,RoadCraft,2026-10,931,1983,ragequit
+781,2584270,Mortal Shell II,2026-10,1015,1982,ragequit
+782,281750,Munin,2026-10,121,1979,ragequit
+783,2113850,Spirit City: Lofi Sessions,2026-10,1399,1977,ragequit
+784,234140,Mad Max,2026-10,936,1976,ragequit
+785,2623190,The Elder Scrolls IV: Oblivion Remastered,2026-10,1014,1963,ragequit
+786,1676840,For The King II,2026-10,768,1963,ragequit
+787,1798230,ATMOSFAR,2026-10,1310,1962,ragequit
+788,4450390,Laguna Rosa: A long story with reckless consequences,2026-10,1644,1958,ragequit
+789,2538150,OyasumiVR,2026-10,1189,1955,ragequit
+790,2277560,WUCHANG: Fallen Feathers,2026-10,788,1950,ragequit
+791,1533390,Gorilla Tag,2026-10,610,1949,ragequit
+792,9900,Star Trek Online,2026-10,1033,1946,ragequit
+793,1815780,Asphalt Legends ,2026-10,1204,1943,ragequit
+794,266410,iRacing,2026-10,737,1941,ragequit
+795,3407390,ENDLESS Legend™ 2,2026-10,840,1939,ragequit
+796,581320,Insurgency: Sandstorm,2026-10,1068,1934,ragequit
+797,787480,Phoenix Wright: Ace Attorney Trilogy,2026-10,840,1934,ragequit
+798,1721470,Poppy Playtime,2026-10,903,1927,ragequit
+799,1995520,Pax Dei,2026-10,914,1923,ragequit
+800,2432860,MENACE,2026-10,1077,1914,ragequit
+801,3819640,Megastore Simulator,2026-10,964,1909,ragequit
+802,287390,METRO Last Light Redux,2026-10,872,1907,ragequit
+803,2163330,Yet Another Zombie Survivors,2026-10,1046,1902,ragequit
+804,1133870,Space Engineers 2,2026-10,893,1902,ragequit
+805,4570720,DragonSword : Awakening,2026-10,774,1897,ragequit
+806,2495100,Hello Kitty Island Adventure,2026-10,1095,1893,ragequit
+807,200260,Batman: Arkham City - Game of the Year Edition,2026-10,1030,1878,ragequit
+808,894020,Death's Door,2026-10,720,1875,ragequit
+809,4705510,Happy Wheels,2026-10,905,1872,ragequit
+810,2189700,nanos world™ Halloween Playtest,2026-10,574,1866,ragequit
+811,1278060,FPV SkyDive : FPV Drone Simulator,2026-10,405,1864,ragequit
+812,1084600,My Time at Sandrock,2026-10,994,1857,ragequit
+813,2879840,Escape Simulator 2,2026-10,679,1853,ragequit
+814,2215200,LEGO® Batman™: Legacy of the Dark Knight,2026-10,794,1844,ragequit
+815,2881650,Content Warning,2026-10,798,1844,ragequit
+816,2781370,EXIT KUN,2026-10,601,1843,ragequit
+817,1325200,Nioh 2: The Complete Edition,2026-10,786,1843,ragequit
+818,1517290,Battlefield™ 2042,2026-10,836,1837,ragequit
+819,4119420,Evitania Online - Idle RPG,2026-10,1411,1830,ragequit
+820,885970,Total War: ROME REMASTERED,2026-10,1056,1829,ragequit
+821,1547000,Grand Theft Auto: San Andreas: The Definitive Edition,2026-10,893,1828,ragequit
+822,265330,Gomo,2026-10,105,1823,ragequit
+823,1984270,Digimon Story Time Stranger,2026-10,938,1818,ragequit
+824,3101040,Magical Girl Witch Trials (魔法少女ノ魔女裁判),2026-10,569,1811,ragequit
+825,201810,Wolfenstein: The New Order,2026-10,640,1810,ragequit
+826,3092660,Reverse: 1999,2026-10,893,1808,ragequit
+827,203770,Crusader Kings II,2026-10,1105,1807,ragequit
+828,255300,Journey of a Roach,2026-10,94,1800,ragequit
+829,1162750,Songs of Syx,2026-10,1080,1798,ragequit
+830,2169200,Sniper Elite: Resistance,2026-10,761,1793,ragequit
+831,1898830,VBridger,2026-10,1090,1790,ragequit
+832,896660,Valheim Dedicated Server,2026-10,1255,1785,ragequit
+833,3808690,Pathogenic,2026-10,1025,1784,ragequit
+834,2994020,Puck,2026-10,828,1782,ragequit
+835,1062520,Dinkum,2026-10,881,1781,ragequit
+836,637090,BATTLETECH,2026-10,1096,1781,ragequit
+837,774171,Muse Dash,2026-10,693,1781,ragequit
+838,2285550,Doloc Town,2026-10,626,1774,ragequit
+839,1353300,Idle Slayer,2026-10,1159,1774,ragequit
+840,346900,AdVenture Capitalist,2026-10,1043,1774,ragequit
+841,339190,Dead Synchronicity: Tomorrow Comes Today,2026-10,90,1773,ragequit
+842,2445260,Tyr,2026-10,954,1772,ragequit
+843,382140,SKYHILL,2026-10,125,1764,ragequit
+844,4621970,Loop Dungeon - Incremental,2026-10,335,1758,ragequit
+845,323720,Decay: The Mare,2026-10,99,1754,ragequit
+846,269210,Hero Siege,2026-10,831,1750,ragequit
+847,1929610,Demonologist,2026-10,435,1745,ragequit
+848,2489330,Whiskerwood,2026-10,970,1740,ragequit
+849,786520,SAO Utils: Beta,2026-10,935,1737,ragequit
+850,2079120,Warudo,2026-10,1031,1737,ragequit
+851,307690,Sleeping Dogs: Definitive Edition,2026-10,910,1735,ragequit
+852,1127400,Mindustry,2026-10,879,1733,ragequit
+853,312060,FINAL FANTASY XIV Online Free Trial,2026-10,1046,1733,ragequit
+854,2119830,MISERY,2026-10,691,1731,ragequit
+855,3230400,Madden NFL 26,2026-10,937,1728,ragequit
+856,2385530,PGA TOUR 2K25,2026-10,910,1726,ragequit
+857,2347080,Frosthaven,2026-10,834,1725,ragequit
+858,3329480,VRCFaceTracking,2026-10,986,1724,ragequit
+859,220240,Far Cry 3,2026-10,746,1724,ragequit
+860,24200,DC Universe™ Online,2026-10,963,1721,ragequit
+861,663090,Granado Espada,2026-10,1273,1718,ragequit
+862,1211020,Wobbly Life,2026-10,790,1715,ragequit
+863,1096530,Solasta: Crown of the Magister,2026-10,740,1714,ragequit
+864,1805320,Romestead,2026-10,691,1712,ragequit
+865,1040200,Crime Scene Cleaner,2026-10,957,1711,ragequit
+866,47890,The Sims™ 3,2026-10,1006,1710,ragequit
+867,1217060,Gunfire Reborn,2026-10,768,1707,ragequit
+868,212500,The Lord of the Rings Online™,2026-10,908,1704,ragequit
+869,972660,Spiritfarer®: Farewell Edition,2026-10,622,1701,ragequit
+870,2239710,Into the Dead: Our Darkest Days,2026-10,803,1700,ragequit
+871,5306540,Groundwork Simulator,2026-10,815,1699,ragequit
+872,1030840,Mafia: Definitive Edition,2026-10,837,1696,ragequit
+873,373420,Divinity: Original Sin - Enhanced Edition,2026-10,784,1693,ragequit
+874,1952920,Strikers Club,2026-10,730,1693,ragequit
+875,621830,WRC 7 FIA World Rally Championship,2026-10,465,1692,ragequit
+876,424030,War of Rights,2026-10,409,1692,ragequit
+877,535930,Two Point Hospital,2026-10,754,1690,ragequit
+878,1878740,Five Nights At Floppa,2026-10,341,1689,ragequit
+879,3606890,Upload Labs,2026-10,1054,1685,ragequit
+880,387290,Ori and the Blind Forest: Definitive Edition,2026-10,675,1681,ragequit
+881,241930,Middle-earth™: Shadow of Mordor™,2026-10,788,1680,ragequit
+882,1817190,Marvel’s Spider-Man: Miles Morales,2026-10,784,1673,ragequit
+883,635260,CarX Drift Racing Online,2026-10,969,1672,ragequit
+884,3314790,CloverPit,2026-10,919,1672,ragequit
+885,1272080,PAYDAY 3,2026-10,792,1663,ragequit
+886,3347970,少女前线,2026-10,821,1662,ragequit
+887,2291060,EARTH DEFENSE FORCE 6,2026-10,559,1659,ragequit
+888,3712080,Funnel Runners,2026-10,322,1657,ragequit
+889,3845070,Dupery: A Game of Solo Deduction,2026-10,863,1657,ragequit
+890,1657630,Slime Rancher 2,2026-10,968,1655,ragequit
+891,488790,South Park™: The Fractured But Whole™,2026-10,766,1652,ragequit
+892,2178480,不思議のダンジョン風来のシレン６とぐろ島探検録,2026-10,698,1651,ragequit
+893,386940,Ultimate Chicken Horse,2026-10,488,1651,ragequit
+894,2784470,9 Kings,2026-10,969,1649,ragequit
+895,4368350,Silly Linguine Cat Simulator Deluxe Online,2026-10,1297,1649,ragequit
+896,2014780,X-Plane 12,2026-10,952,1648,ragequit
+897,3717070,WWE 2K26,2026-10,1009,1647,ragequit
+898,225540,Just Cause™ 3,2026-10,870,1646,ragequit
+899,3115160,"Warhammer 40,000: Boltgun 2",2026-10,679,1645,ragequit
+900,2349820,Hero's Land,2026-10,761,1643,ragequit
+901,1418630,Dread Hunger,2026-10,724,1642,ragequit
+902,2124490,SILENT HILL 2,2026-10,801,1641,ragequit
+903,3962420,Futa Slug EX,2026-10,741,1639,ragequit
+904,1718570,ASTLIBRA Revision,2026-10,549,1635,ragequit
+905,228200,Company of Heroes,2026-10,957,1634,ragequit
+906,3934250,Village in the Shade,2026-10,638,1629,ragequit
+907,3767850,SpiritVale,2026-10,772,1624,ragequit
+908,5212940,Bunker Tidy Up,2026-10,784,1624,ragequit
+909,3052450,Morimens,2026-10,767,1623,ragequit
+910,1569040,Football Manager 2022,2026-10,1019,1617,ragequit
+911,1669360,Socialism Simulator,2026-10,265,1616,ragequit
+912,1198730,Hentai Police,2026-10,175,1604,ragequit
+913,5249210,NekoTrak,2026-10,803,1601,ragequit
+914,533180,Campfire: One of Us Is the Killer,2026-10,326,1601,ragequit
+915,794260,Outward Definitive Edition,2026-10,850,1601,ragequit
+916,312660,Sniper Elite 4,2026-10,767,1598,ragequit
+917,1645820,SurrounDead,2026-10,886,1596,ragequit
+918,20900,The Witcher: Enhanced Edition Director's Cut,2026-10,664,1595,ragequit
+919,3314070,The Sims™ 2 Legacy Collection,2026-10,752,1594,ragequit
+920,3217240,Soccer Manager 2027,2026-10,1016,1593,ragequit
+921,1465470,The Crust,2026-10,755,1591,ragequit
+922,1809540,Nine Sols,2026-10,772,1588,ragequit
+923,327220,Anna's Quest,2026-10,137,1587,ragequit
+924,2956680,LORT,2026-10,423,1587,ragequit
+925,314830,Blackguards 2,2026-10,96,1586,ragequit
+926,249650,Blackguards,2026-10,109,1585,ragequit
+927,1126320,Being a DIK - Season 1,2026-10,1014,1584,ragequit
+928,524220,NieR:Automata™,2026-10,837,1584,ragequit
+929,1840,Source Filmmaker,2026-10,980,1583,ragequit
+930,673750,Super Bunny Man,2026-10,365,1581,ragequit
+931,4098030,Shipping Store Simulator 2037,2026-10,711,1579,ragequit
+932,314810,Randal's Monday,2026-10,103,1577,ragequit
+933,493520,GTFO,2026-10,662,1569,ragequit
+934,1948800,Yi Xian: The Cultivation Card Game,2026-10,707,1558,ragequit
+935,2515020,FINAL FANTASY XVI,2026-10,789,1557,ragequit
+936,4243990,Path of Idle: Old Gods Rising,2026-10,862,1554,ragequit
+937,333420,Cossacks 3,2026-10,687,1549,ragequit
+938,1631270,StarRupture,2026-10,739,1548,ragequit
+939,413410,Danganronpa: Trigger Happy Havoc,2026-10,714,1548,ragequit
+940,3884860,The Wolf Among Us Remastered,2026-10,1162,1545,ragequit
+941,2551020,One-armed robber,2026-10,730,1545,ragequit
+942,2103140,Magicraft,2026-10,721,1542,ragequit
+943,2195250,EA SPORTS FC™ 24,2026-10,878,1540,ragequit
+944,2281730,Combat Master: Season 5,2026-10,887,1529,ragequit
+945,1584090,东方夜雀食堂 - Touhou Mystia's Izakaya,2026-10,578,1526,ragequit
+946,2849080,Kingdom Rush 5: Alliance TD,2026-10,563,1526,ragequit
+947,4688700,Project Exhibitionist,2026-10,953,1526,ragequit
+948,1096900,RPG Maker MZ,2026-10,1100,1514,ragequit
+949,335240,Transformice,2026-10,819,1513,ragequit
+950,386360,SMITE®,2026-10,919,1510,ragequit
+951,4421010,Bills Must Be Paid,2026-10,870,1506,ragequit
+952,3832010,SaveSync: Co-op Save Sharing Made Easy,2026-10,981,1504,ragequit
+953,3934270,How Many Dudes? The Roguelike Autobattler,2026-10,682,1501,ragequit
+954,5033210,Desk Top Racer,2026-10,1017,1499,ragequit
+955,1290000,PowerWash Simulator,2026-10,884,1493,ragequit
+956,213670,South Park™: The Stick of Truth™,2026-10,665,1487,ragequit
+957,780310,The Riftbreaker,2026-10,687,1485,ragequit
+958,1324780,Easy Red 2,2026-10,737,1485,ragequit
+959,594570,Total War: WARHAMMER II,2026-10,866,1478,ragequit
+960,3017860,DOOM: The Dark Ages,2026-10,742,1478,ragequit
+961,254700,Resident Evil 4 (2005),2026-10,896,1475,ragequit
+962,2072450,Like a Dragon: Infinite Wealth,2026-10,745,1475,ragequit
+963,2842040,Star Wars Outlaws,2026-10,587,1474,ragequit
+964,1875830,Shin Megami Tensei V: Vengeance,2026-10,690,1474,ragequit
+965,842980,Dungeon Crusher: Soul Hunters,2026-10,1165,1474,ragequit
+966,2394010,Palworld Dedicated Server,2026-10,1042,1473,ragequit
+967,2742830,Monster Train 2,2026-10,867,1471,ragequit
+968,2404880,Car Dealer Simulator,2026-10,688,1468,ragequit
+969,1940340,Darkest Dungeon® II,2026-10,859,1466,ragequit
+970,1963610,Road to Vostok,2026-10,660,1464,ragequit
+971,1790600,DRAGON BALL: Sparking! ZERO,2026-10,894,1463,ragequit
+972,4075620,Combolands: Roguelike Citybuilder,2026-10,782,1461,ragequit
+973,4164420,My Winter Car,2026-10,655,1457,ragequit
+974,460920,Steep™,2026-10,371,1455,ragequit
+975,2692440,LoveCraft,2026-10,1036,1453,ragequit
+976,816340,Kingdom Rush Origins - Tower Defense,2026-10,551,1450,ragequit
+977,2591280,F1® Manager 2024,2026-10,755,1449,ragequit
+978,4210580,Ore Factory Squad ⛏,2026-10,519,1446,ragequit
+979,209000,Batman™: Arkham Origins,2026-10,757,1446,ragequit
+980,3959890,Tap Tap Loot,2026-10,1061,1444,ragequit
+981,1122340,Chef Life: A Restaurant Simulator,2026-10,532,1442,ragequit
+982,1169040,Necesse,2026-10,748,1439,ragequit
+983,1238860,Battlefield 4™,2026-10,743,1439,ragequit
+984,2333480,RAID: Shadow Legends,2026-10,1033,1439,ragequit
+985,2524890,Pixel Gun 3D: PC Edition,2026-10,982,1438,ragequit
+986,3447040,Sora no Kiseki the 1st,2026-10,428,1431,ragequit
+987,4678800,Train Sim World® 7 ,2026-10,716,1431,ragequit
+988,5053820,Mimic Party,2026-10,594,1430,ragequit
+989,1501750,Lords of the Fallen,2026-10,686,1430,ragequit
+990,1562430,DREDGE,2026-10,795,1430,ragequit
+991,1030830,Mafia II: Definitive Edition,2026-10,692,1428,ragequit
+992,3174070,Texas Hold'em Poker: Pokerist,2026-10,811,1427,ragequit
+993,2799860,INAZUMA ELEVEN: Victory Road,2026-10,778,1421,ragequit
+994,4800590,Supermarket Chaos,2026-10,648,1419,ragequit
+995,4890760,THE DEAD WE KNEW: Open World Survival,2026-10,173,1419,ragequit
+996,2543830,Way of the Hunter 2,2026-10,601,1417,ragequit
+997,719890,Beasts of Bermuda,2026-10,985,1413,ragequit
+998,1922560,Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition,2026-10,897,1411,ragequit
+999,2129530,REANIMAL,2026-10,483,1410,ragequit
+1000,920210,LEGO® Star Wars™: The Skywalker Saga,2026-10,631,1410,ragequit
