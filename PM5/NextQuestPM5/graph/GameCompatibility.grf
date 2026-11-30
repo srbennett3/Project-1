@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Graph author="YangSong020410" created="Sat Nov 28 16:21:41 PST 2026" guiVersion="7.6.2.27" id="1795911701046" name="GameCompatibility" showComponentDetails="true">
+<Global>
+<Metadata id="Metadata2">
+<Record fieldDelimiter=";" name="DWGameCompatibility" recordDelimiter="\n" type="delimited">
+<Field name="app_id" size="10" type="integer"/>
+<Field name="name" size="255" type="string"/>
+<Field name="linux" type="boolean"/>
+<Field name="is_casual" type="long"/>
+<Field name="is_action" type="long"/>
+<Field name="deck_category" size="50" type="string"/>
+<Field name="deck_provenance" size="50" type="string"/>
+</Record>
+</Metadata>
+<Metadata id="Metadata0">
+<Record fieldDelimiter=";" name="Game" recordDelimiter="\n" type="delimited">
+<Field name="app_id" size="10" type="integer"/>
+<Field name="name" size="255" type="string"/>
+<Field name="linux" type="boolean"/>
+<Field name="is_casual" type="long"/>
+<Field name="is_action" type="long"/>
+</Record>
+</Metadata>
+<Metadata id="Metadata1">
+<Record fieldDelimiter="," label="steamfps-games" name="steamfps_games" previewAttachment="${DATAIN_DIR}/steamfps-games.csv" previewAttachmentCharset="UTF-8" quoteChar="&quot;" quotedStrings="true" recordDelimiter="\n" skipSourceRows="1" type="delimited">
+<Field name="appid" type="integer"/>
+<Field name="slug" type="string"/>
+<Field name="title" type="string"/>
+<Field name="release_year" type="string"/>
+<Field name="unreleased" type="string"/>
+<Field name="popularity_rank" type="string"/>
+<Field name="genres" type="string"/>
+<Field name="machine_low" type="string"/>
+<Field name="machine_medium" type="string"/>
+<Field name="machine_high" type="string"/>
+<Field name="machine_resolution" type="string"/>
+<Field name="machine_provenance" type="string"/>
+<Field name="machine_fps" type="string"/>
+<Field name="machine_reports" type="string"/>
+<Field name="deck_category" size="50" type="string"/>
+<Field name="deck_verdict" type="string"/>
+<Field name="deck_provenance" size="50" type="string"/>
+<Field name="deck_fps" type="string"/>
+<Field name="deck_reports" type="string"/>
+<Field name="frame_native_status" type="string"/>
+<Field name="frame_game_type" type="string"/>
+<Field name="frame_streamed_from" type="string"/>
+<Field name="protondb_tier" type="string"/>
+<Field name="protondb_reports" type="string"/>
+<Field name="protondb_confidence" type="string"/>
+<Field name="controller_support" type="string"/>
+<Field name="recommended_ram_gb" type="string"/>
+<Field name="recommended_vram_gb" type="string"/>
+<Field name="coop" type="string"/>
+<Field name="local_coop" type="string"/>
+<Field name="pvp" type="string"/>
+<Field name="steam_url" type="string"/>
+<Field name="steamfps_url" type="string"/>
+</Record>
+</Metadata>
+<Connection database="MYSQL" dbURL="jdbc:mysql://localhost:3306/NextQuest" id="JDBC0" jdbcSpecific="MYSQL" name="NextQuest" password="password" type="JDBC" user="root"/>
+<GraphParameters>
+<GraphParameterFile fileURL="workspace.prm"/>
+</GraphParameters>
+<Dictionary/>
+</Global>
+<Phase number="0">
+<Node dbConnection="JDBC0" guiName="DatabaseReader" guiX="145" guiY="150" id="DATABASE_READER" type="DB_INPUT_TABLE">
+<attr name="sqlQuery"><![CDATA[SELECT Game.app_id, Game.name, Game.linux,
+  MAX(CASE WHEN Genre.name = 'Casual' THEN 1 ELSE 0 END) AS is_casual,
+  MAX(CASE WHEN Genre.name = 'Action' THEN 1 ELSE 0 END) AS is_action
+FROM Game
+LEFT OUTER JOIN GameGenre ON Game.app_id = GameGenre.app_id
+LEFT OUTER JOIN Genre ON GameGenre.genre_id = Genre.genre_id
+GROUP BY Game.app_id, Game.name, Game.linux;]]></attr>
+</Node>
+<Node dbConnection="JDBC0" dbTable="DWGameCompatibility" fieldMap="$app_id:=app_id;$name:=name;$linux:=linux;$is_casual:=is_casual;$is_action:=is_action;$deck_category:=deck_category;$deck_provenance:=deck_provenance;" guiName="DatabaseWriter" guiX="720" guiY="275" id="DATABASE_WRITER" type="DB_OUTPUT_TABLE"/>
+<Node guiName="ExtHashJoin" guiX="470" guiY="275" id="EXT_HASH_JOIN" ignoreCase="false" joinKey="$app_id=$appid" joinType="inner" slaveDuplicates="false" type="EXT_HASH_JOIN">
+<attr name="transform"><![CDATA[//#CTL2
+
+/**
+ * Transforms input record into output record.
+ *
+ * @return OK to send the record to the first output port, ALL to send it to all output ports, SKIP to skip it,
+ *         STOP to stop the processing, or the number of the output port to send the record to.
+ */
+function integer transform() {
+	$out.0.app_id = $in.0.app_id;
+	$out.0.name = $in.0.name;
+	$out.0.linux = $in.0.linux;
+	$out.0.is_casual = $in.0.is_casual;
+	$out.0.is_action = $in.0.is_action;
+	$out.0.deck_category = $in.1.deck_category;
+	$out.0.deck_provenance = $in.1.deck_provenance;
+
+	return ALL;
+}
+]]></attr>
+</Node>
+<Node charset="UTF-8" dataPolicy="strict" fileURL="${DATAIN_DIR}/steamfps-games.csv" guiName="FlatFileReader" guiX="145" guiY="375" id="FLAT_FILE_READER" quoteCharacter="&quot;" quotedStrings="true" skipRows="0" trim="true" type="FLAT_FILE_READER"/>
+<Edge fromNode="DATABASE_READER:0" guiBendpoints="" guiRouter="Manhattan" id="Edge2" inPort="Port 0 (driver)" metadata="Metadata0" outPort="Port 0 (out)" toNode="EXT_HASH_JOIN:0"/>
+<Edge fromNode="EXT_HASH_JOIN:0" guiBendpoints="" guiRouter="Manhattan" id="Edge5" inPort="Port 0 (in)" metadata="Metadata2" outPort="Port 0 (out)" toNode="DATABASE_WRITER:0"/>
+<Edge fromNode="FLAT_FILE_READER:0" guiBendpoints="" guiRouter="Manhattan" id="Edge3" inPort="Port 1 (slave)" metadata="Metadata1" outPort="Port 0 (output)" toNode="EXT_HASH_JOIN:1"/>
+</Phase>
+<Phase number="1">
+<Node dbConnection="JDBC0" guiName="DatabaseReader" guiX="145" guiY="625" id="DATABASE_READER1" type="DB_INPUT_TABLE">
+<attr name="sqlQuery"><![CDATA[SELECT *
+FROM DWGameCompatibility;]]></attr>
+</Node>
+<Edge fromNode="DATABASE_READER1:0" guiBendpoints="" guiRouter="Manhattan" id="Edge6" inPort="Port 0 (input)" metadata="Metadata2" outPort="Port 0 (out)" toNode="SPREADSHEET_DATA_WRITER:0"/>
+<Node existingSheetsActions="CLEAR_SHEETS" fileURL="${DATAOUT_DIR}/GameCompatibility.xlsx" guiName="SpreadsheetDataWriter" guiX="395" guiY="625" id="SPREADSHEET_DATA_WRITER" sheet="Sheet1" type="SPREADSHEET_WRITER" writeMode="OVERWRITE_SHEET_IN_MEMORY">
+<attr name="mapping"><![CDATA[<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<mapping>
+    <globalAttributes>
+        <step>1</step>
+        <orientation>VERTICAL</orientation>
+        <writeHeader>true</writeHeader>
+    </globalAttributes>
+    <defaultSkip>1</defaultSkip>
+    <headerGroups>
+        <headerGroup skip="1">
+            <cloverField>app_id</cloverField>
+            <headerRanges>
+                <headerRange begin="A1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>name</cloverField>
+            <headerRanges>
+                <headerRange begin="B1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>linux</cloverField>
+            <headerRanges>
+                <headerRange begin="C1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>is_casual</cloverField>
+            <headerRanges>
+                <headerRange begin="D1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>is_action</cloverField>
+            <headerRanges>
+                <headerRange begin="E1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>deck_category</cloverField>
+            <headerRanges>
+                <headerRange begin="F1"/>
+            </headerRanges>
+        </headerGroup>
+        <headerGroup skip="1">
+            <cloverField>deck_provenance</cloverField>
+            <headerRanges>
+                <headerRange begin="G1"/>
+            </headerRanges>
+        </headerGroup>
+    </headerGroups>
+</mapping>
+]]></attr>
+</Node>
+</Phase>
+</Graph>

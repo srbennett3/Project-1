@@ -19,6 +19,12 @@ CS5200 DBMS Project Guidelines.docx
 5200_Project1_UML_Markup.pdf
 data-clean/.DS_Store
 .DS_Store
+# CloverDX license file: never commit / never share
+licenses/
+PM5/NextQuestPM5/licenses/
+# Excel lock files
+~$*
+PM5/NextQuestPM5/data-out/~$*.xlsx
 developers.csv
 game_developers.csv
 game_genres.csv
