@@ -22,15 +22,25 @@ Combine existing NextQuest game data with external datasets to analyze Steam Dec
 
 ## ETL 1 – Game Compatibility
 
-**Status:** Pending implementation
+**Status:** Implemented and successfully executed
 
 - Internal source: NextQuest Game, GameGenre and Genre tables.
 - External source: `steamfps-games.csv`
 - Extraction query: `sql/ETL1-extract-game-compatibility.sql`
 - Warehouse table: `DWGameCompatibility`
-- Expected output: `GameCompatibility.xlsx`
+- Graph: `NextQuestPM5/graph/GameCompatibility.grf`
+- Output: `NextQuestPM5/data-out/GameCompatibility.xlsx`
 
-Use ETL 2 as a reference when building this workflow.
+### Workflow Components
+
+- DatabaseReader: Runs the extraction query and returns 34,000 games.
+- FlatFileReader: Reads 15,965 rows from `steamfps-games.csv`.
+- ExtHashJoin: Performs an inner join on Steam App ID, producing 4,308 matching records.
+- DatabaseWriter: Loads the joined records into `DWGameCompatibility`.
+- DatabaseReader: Retrieves the warehouse records.
+- SpreadsheetDataWriter: Exports the 4,308 records to `GameCompatibility.xlsx`.
+
+Both phases finished with status FINISHED_OK.
 
 ## ETL 2 – Game Popularity
 
@@ -56,34 +66,32 @@ All three execution phases completed successfully.
 
 ## Visualization Hypotheses
 
-Google Sheets will be used to create the following five visualizations.
+The five charts are in `visualizations`. Each write-up is in `report/PM5-NextQuest.pdf`.
 
-| Chart | Hypothesis | Source |
-|---|---|---|
-| 1 | Games with native Linux support have higher Steam Deck Verified rates. | ETL 1 |
-| 2 | Casual games have higher Steam Deck Verified rates than Action games. | ETL 1 |
-| 3 | Games with higher positive review percentages have higher average concurrent player counts. | ETL 2 |
-| 4 | Free games have higher average concurrent player counts than paid games. | ETL 2 |
-| 5 | Older games have higher average concurrent player counts than recently released games. | ETL 2 |
+| Chart | Hypothesis | Source | Result | Files |
+|---|---|---|---|---|
+| 1 | Games with native Linux support have higher Steam Deck Verified rates. | ETL 1 | Holds. Linux-supported games were Verified 25% of the time, compared with 17% for the others. | `visualizations/ETL1_Hypothesis1.docx` |
+| 2 | Casual games have higher Steam Deck Verified rates than Action games. | ETL 1 | Does not hold. Casual games were Verified 18% of the time. Action games were 20%. | `visualizations/ETL1_Hypothesis2.docx` |
+| 3 | Games with higher positive review percentages have higher average concurrent player counts. | ETL 2 | Does not hold. A higher positive percentage is not a higher median player count. | `visualizations/ETL2_Hypothesis3.xlsx`, `ETL2_Hypothesis3.png` |
+| 4 | Free games have higher average concurrent player counts than paid games. | ETL 2 | Holds for this dataset. Free games have a higher median player count than paid games. | `visualizations/ETL2_Hypothesis4.xlsx`, `ETL2_Hypothesis4.png` |
+| 5 | Older games have higher average concurrent player counts than recently released games. | ETL 2 | Holds for this dataset. Older release periods have a higher median player count. | `visualizations/ETL2_Hypothesis5.xlsx`, `ETL2_Hypothesis5.png` |
 
-Each visualization should include:
+Each chart in the PDF includes the hypothesis, the chart, the results, whether the results support the hypothesis, and a recommended action.
 
-- Hypothesis
-- Chart
-- Results
-- Whether the results validate or invalidate the hypothesis
-- Significance and recommended action
+## Report
+
+The submission report is `report/PM5-NextQuest.pdf`. The shared demo steps are in `PM5 demo.md` at the repository root.
 
 ## Remaining Tasks
 
-- [ ] Implement and test ETL 1.
-- [ ] Document ETL 1 and capture workflow screenshots.
-- [ ] Verify the ETL 2 spreadsheet output.
-- [ ] Create all five visualizations and accompanying analyses.
-- [ ] Document both external data sources.
-- [ ] Compile the final PM5 PDF report.
-- [ ] Prepare the CloverDX ZIP submission, excluding large data files and the report.
-- [ ] Ensure all team members are prepared to demonstrate the workflows and visualizations.
+- [x] Implement and test ETL 1.
+- [x] Document ETL 1 and capture workflow screenshots.
+- [x] Verify the ETL 2 spreadsheet output.
+- [x] Create all five visualizations and accompanying analyses.
+- [x] Document both external data sources.
+- [x] Compile the final PM5 PDF report.
+- [ ] Prepare the CloverDX ZIP of `NextQuestPM5`. Exclude `data-in/steamfps-games.csv` and exclude the PDF. Do not use a .rar file.
+- [ ] Have each team member run through `PM5 demo.md` before the presentation.
 
 ## Collaboration
 
