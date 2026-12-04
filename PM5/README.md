@@ -82,19 +82,3 @@ Each chart in the PDF includes the hypothesis, the chart, the results, whether t
 
 The submission report is `report/PM5-NextQuest.pdf`. The shared demo steps are in `PM5 demo.md` at the repository root.
 
-## Remaining Tasks
-
-- [x] Implement and test ETL 1.
-- [x] Document ETL 1 and capture workflow screenshots.
-- [x] Verify the ETL 2 spreadsheet output.
-- [x] Create all five visualizations and accompanying analyses.
-- [x] Document both external data sources.
-- [x] Compile the final PM5 PDF report.
-- [ ] Prepare the CloverDX ZIP of `NextQuestPM5`. Exclude `data-in/steamfps-games.csv` and exclude the PDF. Do not use a .rar file.
-- [ ] Have each team member run through `PM5 demo.md` before the presentation.
-
-## Collaboration
-
-Store workflow screenshots in `screenshots`, visualization exports in `visualizations`, and report materials in `report`.
-
-Pull the latest repository changes before beginning work. Avoid modifying another member's workflow without coordinating with them.
